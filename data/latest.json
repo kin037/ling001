@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T03:35:01.752565+08:00",
+    "generated_at": "2026-11-29T02:21:38.262323+08:00",
     "timezone": "Asia/Shanghai",
     "mode": "daily",
     "system_version": "3.0"
@@ -10,7 +10,7 @@
       "status": "confirmed",
       "source": "新浪财经-广期所碳酸锂期货",
       "source_url": "https://finance.sina.com.cn/futures/quotes/LC0.shtml",
-      "retrieved_at": "2026-11-27T19:35:03.656727+00:00",
+      "retrieved_at": "2026-11-28T18:21:39.888236+00:00",
       "main_contract": {
         "contract": "碳酸锂连续",
         "open": 82380.0,
@@ -199,9 +199,9 @@
       }
     },
     "usd_cnh": {
-      "value": 6.6546,
-      "change_pct": -0.1,
-      "change": -0.0067,
+      "value": 6.6551,
+      "change_pct": -0.09,
+      "change": -0.0062,
       "high": 6.6668,
       "low": 6.6529,
       "date": "2026-11-28",
@@ -250,7 +250,7 @@
     "fomc": {
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "retrieved_at": "2026-11-27T19:35:05.772404+00:00",
+      "retrieved_at": "2026-11-28T18:21:42.092953+00:00",
       "status": "confirmed",
       "meetings": [
         {
@@ -343,7 +343,7 @@
         "code": "PLS",
         "label": "Pilbara Minerals（皮尔巴拉矿业）",
         "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/PLS/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
-        "retrieved_at": "2026-11-27T19:35:06.137823+00:00",
+        "retrieved_at": "2026-11-28T18:21:42.684625+00:00",
         "status": "confirmed",
         "announcements": [
           {
@@ -387,7 +387,7 @@
         "code": "MIN",
         "label": "Mineral Resources（矿产资源）",
         "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/MIN/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
-        "retrieved_at": "2026-11-27T19:35:06.509908+00:00",
+        "retrieved_at": "2026-11-28T18:21:43.178023+00:00",
         "status": "confirmed",
         "announcements": [
           {
@@ -431,7 +431,7 @@
         "code": "IGO",
         "label": "IGO Limited（天齐澳洲合资方）",
         "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/IGO/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
-        "retrieved_at": "2026-11-27T19:35:06.780056+00:00",
+        "retrieved_at": "2026-11-28T18:21:43.626643+00:00",
         "status": "confirmed",
         "announcements": [
           {
@@ -475,7 +475,7 @@
         "code": "LTR",
         "label": "Lithium Plus Minerals",
         "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/LTR/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
-        "retrieved_at": "2026-11-27T19:35:08.079084+00:00",
+        "retrieved_at": "2026-11-28T18:21:44.288418+00:00",
         "status": "confirmed",
         "announcements": [
           {
@@ -519,7 +519,7 @@
         "code": "CXO",
         "label": "Core Lithium（核心锂业）",
         "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/CXO/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
-        "retrieved_at": "2026-11-27T19:35:08.187422+00:00",
+        "retrieved_at": "2026-11-28T18:21:44.624266+00:00",
         "status": "confirmed",
         "announcements": [
           {
@@ -563,7 +563,7 @@
     "ALB": {
       "name": "Albemarle Investor Relations",
       "source_url": "https://investors.albemarle.com/news-and-events/news/default.aspx",
-      "retrieved_at": "2026-11-27T19:35:08.327801+00:00",
+      "retrieved_at": "2026-11-28T18:21:44.826424+00:00",
       "status": "confirmed",
       "note": "IR页面多为动态渲染，若标题为空表示未能解析出新闻条目。",
       "titles": [
@@ -623,65 +623,65 @@
       "status": "discovery_only",
       "source": "Bing News",
       "source_url": "https://www.bing.com/news/search?q=%E9%94%82%E7%94%B5%E6%B1%A0%20%E7%A2%B3%E9%85%B8%E9%94%82%20%E4%BB%B7%E6%A0%BC%20%E5%BC%80%E5%B7%A5%E7%8E%87&format=rss&setlang=zh-hans",
-      "retrieved_at": "2026-11-27T19:35:08.711187+00:00",
+      "retrieved_at": "2026-11-28T18:21:45.236489+00:00",
       "items": [
         {
           "title": "国内电池厂开工率有望5月回升，碳酸锂二季度或触10万元/吨后反弹",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20230417A08XKO00&c=16067762873668343163&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20230417A08XKO00&c=16067762873668343163&mkt=en-us",
           "published": "Mon, 17 Apr 2023 13:20:00 GMT",
           "description": "锂电池关键材料碳酸锂价格暴跌不止，已经引发了业内人士对行业发展的担忧。 4月17日，澎湃新闻记者从部分电池厂商和行业人士处了解到，目前国内主要电池厂商的去库存工作或将延续至5月，此后产能的开工率有望回升，这或将带动原材料采购需求的提振。"
         },
         {
           "title": "碳酸锂，重挫超7%！三个月跌近50%，发生了什么？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2fwww.sohu.com%2fa%2f1106170805_122014422&c=9704288306015879038&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2fwww.sohu.com%2fa%2f1106170805_122014422&c=9704288306015879038&mkt=en-us",
           "published": "Wed, 25 Nov 2026 06:02:00 GMT",
           "description": "11月25日，碳酸锂期货2701合约一度跌超8%。截至发稿，该合约跌幅7.5%，盘中探底至82620元/吨，刷新年内低点。 从9月初至今，碳酸锂价格自超16万元/吨的相对高点加速下落，三月间近乎腰斩。 广发期货研报显示，上周碳酸锂产量小幅回落，锂辉石部分产线检修降低开工，大厂复产云母产量有所增加，近期盐湖受气温影响小减，11月预计供应端仍维持小幅环增预期。需求中短期维持韧性，但旺季下游排产较前期预 ..."
         },
         {
           "title": "【产业调研】江浙皖碳酸锂产业链调研报告",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2fwww.sohu.com%2fa%2f1102990305_122014422&c=1253062958090640384&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2fwww.sohu.com%2fa%2f1102990305_122014422&c=1253062958090640384&mkt=en-us",
           "published": "Wed, 18 Nov 2026 00:12:00 GMT",
           "description": "碳酸锂调研：澳矿复产有韧性，津巴出口禁令料严格落实；回收产能超前但废料不足，退役潮迟至2030年后；下游低库存刚需采购，27Q1需求悲观预期或存纠偏；期现商库存低、关注反套。价格预计7万—15万元/吨震荡，跌破7万概率小。 PART 01 调研背景 2026年下半年碳酸锂市场价格脱离传统基本面，在资金博弈、宏观情绪压制等作用下持续下跌，市场定价权重聚焦于资金面及需求侧担忧。消息面上，枧下窝锂矿采矿 ..."
         },
         {
           "title": "“金九”落空，碳酸锂价格跌至12万元关口，下游10月排产增速或放缓",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202610023888327118.html&c=11299580961784717987&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202610023888327118.html&c=11299580961784717987&mkt=en-us",
           "published": "Fri, 02 Oct 2026 01:55:00 GMT",
           "description": "根据多平台数据，目前电池级碳酸锂的送到成交价最低已跌破12万元/吨，均价则跌至12万元/吨出头。9月30日，上海钢联电池级 ..."
         },
         {
-          "title": "淡季暴涨约20%，碳酸锂15万元/吨“指日可待”？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2f36kr.com%2fp%2f3572499198196614&c=2649016666661094423&mkt=en-us",
-          "published": "Thu, 27 Nov 2025 16:00:00 GMT",
-          "description": "碳酸锂价格在11月份大幅上涨，并于11月19日和11月20日两度突破10万元/吨的重要关口，从而打开了价格的想象空间。此前的6月份，碳酸锂还在为跌破6万元/吨重要关口而发愁，深陷“底在何方”的困扰，但不到半年时间，当日的“烫手山芋”却已变成“香饽饽”。急速华丽转身的背后，是碳酸锂的供需出现了新叙事，抑或流动资金在兴风作浪？"
-        },
-        {
           "title": "锂矿供给放量，锂价还能撑住吗？2027年碳酸锂价格展望",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611263940623854.html&c=6027390536055563337&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611263940623854.html&c=6027390536055563337&mkt=en-us",
           "published": "Thu, 26 Nov 2026 08:19:00 GMT",
           "description": "2026年5月中旬，电池级碳酸锂现货价格一度突破20万元/吨。此后，随着国内锂矿复产预期升温、海外矿石进口增加，以及市场对2027年供给放量的担忧加剧，锂价持续回落。截至11月24日，Mysteel电池级碳酸锂现货均价已降至约9.05万元/吨。 展望2027年，锂市场将进入一个新的供需博弈阶段。 供给端，澳大利亚矿山扩产复产、非洲锂资源开发以及国内江西锂云母矿山复产，将共同推动全球锂资源供应增长。"
         },
         {
+          "title": "淡季暴涨约20%，碳酸锂15万元/吨“指日可待”？",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2f36kr.com%2fp%2f3572499198196614&c=2649016666661094423&mkt=en-us",
+          "published": "Thu, 27 Nov 2025 16:00:00 GMT",
+          "description": "碳酸锂价格在11月份大幅上涨，并于11月19日和11月20日两度突破10万元/吨的重要关口，从而打开了价格的想象空间。此前的6月份，碳酸锂还在为跌破6万元/吨重要关口而发愁，深陷“底在何方”的困扰，但不到半年时间，当日的“烫手山芋”却已变成“香饽饽”。急速华丽转身的背后，是碳酸锂的供需出现了新叙事，抑或流动资金在兴风作浪？"
+        },
+        {
           "title": "碳酸锂调研报告：产业链普遍认为8万元/吨成为心理支撑位",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611173932687648.html&c=12813981157681334079&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611173932687648.html&c=12813981157681334079&mkt=en-us",
           "published": "Tue, 17 Nov 2026 01:38:00 GMT",
           "description": "在价格运行中枢方面，产业链普遍认为碳酸锂价格若反弹至15万元/吨以上便已进入高估值区间，年内价格大幅上行面临较大阻力，预计8万元/吨成为中游买料与产业链运行的心理支撑位，价格运行区间预计在7万至15万元/吨之间，跌破7万元/吨的概率较小。"
         },
         {
-          "title": "碳酸锂跌到8万，锂矿老板为何还在扩产",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261120%2fc682036936.shtml&c=2864046565552289948&mkt=en-us",
-          "published": "Thu, 19 Nov 2026 11:39:00 GMT",
-          "description": "正文：碳酸锂价格从2022年高点一路下行，到2024年下半年，市场上已经能看到每吨8万元左右的报价。按常理，这个价格已经跌破了不少锂矿项目的成本线，行业应该进入减产、出清、收缩的阶段。但实际情况是，江西、四川、青海、西藏多个锂矿和盐湖项目仍 ..."
-        },
-        {
           "title": "碳酸锂俯冲10万元/吨，锂电材料加速震荡调整",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2fnews.bjx.com.cn%2fhtml%2f20261029%2f1518094.shtml&c=2954716459121200908&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2fnews.bjx.com.cn%2fhtml%2f20261029%2f1518094.shtml&c=2954716459121200908&mkt=en-us",
           "published": "Thu, 29 Oct 2026 01:52:00 GMT",
           "description": "近一年多来，锂电池材料价格走出了震荡起伏的“过山车”行情。碳酸锂、六氟磷酸锂、磷酸铁锂、电解液等核心材料，在2025年下半年至2026年上半年，经历了不同幅度的上涨，尤其是碳酸锂、六氟磷酸锂涨幅迅猛，但进入2026年三季度后价格普遍下行，整体进入 ..."
         },
         {
+          "title": "碳酸锂跌到8万，锂矿老板为何还在扩产",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261120%2fc682036936.shtml&c=2864046565552289948&mkt=en-us",
+          "published": "Thu, 19 Nov 2026 11:39:00 GMT",
+          "description": "正文：碳酸锂价格从2022年高点一路下行，到2024年下半年，市场上已经能看到每吨8万元左右的报价。按常理，这个价格已经跌破了不少锂矿项目的成本线，行业应该进入减产、出清、收缩的阶段。但实际情况是，江西、四川、青海、西藏多个锂矿和盐湖项目仍 ..."
+        },
+        {
           "title": "生意社：本周六氟磷酸锂价格加速下行（11.23-11.27）",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6c46764edc8755aa59afb1db78&url=https%3a%2f%2ffinance.sina.com.cn%2fmoney%2ffuture%2fnyzx%2f2026-11-26%2fdoc-inkaaaxi3767859.shtml&c=15919138982322134748&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb91f3d49ba904eb51a8549b183&url=https%3a%2f%2ffinance.sina.com.cn%2fmoney%2ffuture%2fnyzx%2f2026-11-26%2fdoc-inkaaaxi3767859.shtml&c=15919138982322134748&mkt=en-us",
           "published": "Thu, 26 Nov 2026 01:42:00 GMT",
           "description": "一、本周六氟磷酸锂价格加速下行。据生意社监测系统显示，截止11月26日，生意社六氟磷酸锂(电池级)基准价为80000元/吨，与本月初相比，下降了21.57%。 二、原料端：碳酸锂期现同步破位，成本持续下移，六氟磷酸锂理进一步走弱。碳酸锂占六氟成本比重偏高，其快速回落直接击穿了成本支撑，是本周价格下行的核心驱动。据生意社监测系统显示，截止11月26日，生意社碳酸锂(电池级)基准价为88000.00元 ..."
         }
@@ -701,16 +701,16 @@
           "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wc0JoSldmc05zeTZFWVVaM3A4THZmY0hyTHF5ZUI4MXBOSzZHaVZxcnE3Rmo3VjJWYUowT2NsWEVGdFlCSDdYbTlRZFBZdDFWdFVn?oc=5\" target=\"_blank\">电芯不再“一芯难求”，锂电会否成为下一个光伏？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">维科号</font>"
         },
         {
-          "title": "2026H1全球锂电池磷酸铁锂正极出货TOP10 - 新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00RWNqX215WXZyNE0zcVZXcWNQdHJxZ2poaDc0Ulh2aHNaNDI2MG1ia3lPVFpOTUZNaEFVUHdNZkd1WlFXTWRaT002VXNlZ3VwOG1uX1dFRV9RWFBYV05KZnBBckV3VVBlLTJwcEMxZ2VyNXZTekNRTQ?oc=5",
-          "published": "Fri, 17 Jul 2026 07:00:00 GMT",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE00RWNqX215WXZyNE0zcVZXcWNQdHJxZ2poaDc0Ulh2aHNaNDI2MG1ia3lPVFpOTUZNaEFVUHdNZkd1WlFXTWRaT002VXNlZ3VwOG1uX1dFRV9RWFBYV05KZnBBckV3VVBlLTJwcEMxZ2VyNXZTekNRTQ?oc=5\" target=\"_blank\">2026H1全球锂电池磷酸铁锂正极出货TOP10</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>"
-        },
-        {
           "title": "六氟磷酸锂价格“跌宕起伏”背后的真相：寡头垄断下的行业洗牌 - 华尔街见闻",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sQ0VCZy0teU9tb2xsLVB2TEMxN1J5TldBZ2lJLVAydVk1UWVyVXZmbVZKcmppdVNiVUZTZzVYc1hSUVNzUHIyV1AtWWYzUHZ4aUxV?oc=5",
           "published": "Thu, 16 Apr 2026 07:00:00 GMT",
           "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sQ0VCZy0teU9tb2xsLVB2TEMxN1J5TldBZ2lJLVAydVk1UWVyVXZmbVZKcmppdVNiVUZTZzVYc1hSUVNzUHIyV1AtWWYzUHZ4aUxV?oc=5\" target=\"_blank\">六氟磷酸锂价格“跌宕起伏”背后的真相：寡头垄断下的行业洗牌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华尔街见闻</font>"
+        },
+        {
+          "title": "2026H1全球锂电池磷酸铁锂正极出货TOP10 - 新浪财经",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00RWNqX215WXZyNE0zcVZXcWNQdHJxZ2poaDc0Ulh2aHNaNDI2MG1ia3lPVFpOTUZNaEFVUHdNZkd1WlFXTWRaT002VXNlZ3VwOG1uX1dFRV9RWFBYV05KZnBBckV3VVBlLTJwcEMxZ2VyNXZTekNRTQ?oc=5",
+          "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE00RWNqX215WXZyNE0zcVZXcWNQdHJxZ2poaDc0Ulh2aHNaNDI2MG1ia3lPVFpOTUZNaEFVUHdNZkd1WlFXTWRaT002VXNlZ3VwOG1uX1dFRV9RWFBYV05KZnBBckV3VVBlLTJwcEMxZ2VyNXZTekNRTQ?oc=5\" target=\"_blank\">2026H1全球锂电池磷酸铁锂正极出货TOP10</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>"
         },
         {
           "title": "阶段性机会来临，锂能买了么？| A股2026投资策略⑪ - Jiemian.com",
@@ -724,89 +724,71 @@
       "status": "discovery_only",
       "source": "Bing News",
       "source_url": "https://www.bing.com/news/search?q=%E9%94%82%E7%9B%90%20%E7%A2%B3%E9%85%B8%E9%94%82%20%E5%87%8F%E4%BA%A7%20%E4%BE%9B%E5%BA%94&format=rss&setlang=zh-hans",
-      "retrieved_at": "2026-11-27T19:35:09.321442+00:00",
+      "retrieved_at": "2026-11-28T18:21:45.838102+00:00",
       "items": [
         {
+          "title": "供需宽松压制现货价格，碳酸锂逼近成本线，锂盐进入底部博弈阶段",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107613267_121123923&c=12565840683238338352&mkt=en-us",
+          "published": "Sat, 28 Nov 2026 00:13:00 GMT",
+          "description": "2026 年 11 月 27 日，长江综合电池级碳酸锂（99.5%）均价 85000 元 / 吨，较上一交易日下跌 1000 元 / 吨；工业级碳酸锂（99.2%）均价 82000 元 / 吨，同步下调 1000 元 / 吨。期货盘面走出分化行情，碳酸锂主力合约小幅反弹，收涨 1.32%，报 84220 元 / 吨，形成 “现货承压下行、期货资金小幅修复” 的走势。 当前锂盐产业链处于上游供应放量 ..."
+        },
+        {
           "title": "雅保卖矿，澳矿停产，赣锋、宁王逆势加码，2024年碳酸锂价格将走向 ...",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2fwww.36kr.com%2fp%2f2616664064139401&c=8737760938187403349&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2fwww.36kr.com%2fp%2f2616664064139401&c=8737760938187403349&mkt=en-us",
           "published": "Mon, 22 Jan 2024 15:59:00 GMT",
           "description": "作为全球最大的锂电池生产商，近年来，宁德时代不断加大对上游锂矿的布局，矿山遍布全球。如今，即便在碳酸锂价格下行的情况下，依然逆势扩充产能。 除了在玻利维亚的项目，不久前，瑞士银行曾表示，受宁德时代在江西省一个大型项目的推动，未来两年（2024—2025年）中国的产量将增长40%。"
         },
         {
-          "title": "六氟磷酸锂 | 需求跟进不足 市场博弈加剧",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107179831_559891&c=9782325089708277176&mkt=en-us",
-          "published": "Fri, 27 Nov 2026 06:53:00 GMT",
-          "description": "本周国内六氟磷酸锂市场延续下行趋势，整体交投氛围清淡，主流商谈难以放量。本周价格下行趋势虽仍在，但下跌节奏较前期有所放缓。这与在产企业下调生产负荷、收紧低价货源供应的操作相关，但需求端缺乏托底，价格反弹的条件并不具备，市场价格在弱势中缓慢下探。 原料碳酸锂本周价格继续下跌，是压制六氟磷酸锂行情的核心因素。锂盐价格走弱，一方面使六氟的理论成本线下移，为价格下调提供了空间；另一方面强化了市场对后市的看 ..."
-        },
-        {
-          "title": "工业硅方向性驱动不足 碳酸锂悲观情绪仍在发酵",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107015236_122014422&c=15079439059541217925&mkt=en-us",
-          "published": "Fri, 27 Nov 2026 02:01:00 GMT",
-          "description": "商品普涨带动盘面偏强，上游在成本支撑下挺价，期现商出货后现货资源更紧、基差报价走强，下游维持刚需;但多晶硅排产偏弱压制光伏需求。短期走势主要受新疆大厂开工预期影响，方向性驱动不强。 【多晶硅】 宏观情绪回暖带动低位反弹，但12月部分原计划减产的硅料厂可能推迟，综合产量变动有限;上游库存继续累积，下游价格持续下跌、采购量偏少。硅片供应相对充足，电池片价格回落进一步压制成交，仅头部硅片企业挺价形成底部 ..."
-        },
-        {
           "title": "锂矿供给放量，锂价还能撑住吗？2027年碳酸锂价格展望",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611263940623854.html&c=16636359495831146429&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611263940623854.html&c=16636359495831146429&mkt=en-us",
           "published": "Thu, 26 Nov 2026 08:19:00 GMT",
           "description": "2026年5月中旬， 电池 级碳酸 锂 现货价格一度突破20万元/吨。此后，随着国内 锂 矿复产预期升温、海外矿石进口增加，以及市场对2027年供给放量的担忧加剧， 锂 价持续回落。截至11月24日，Mysteel 电池 级碳酸锂现货均价已降至约9.05万元/吨。"
         },
         {
           "title": "碳酸锂期货跌破12万，单月跌21.81%，旺季为何不旺？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260930A03PK100&c=15344031834614605528&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260930A03PK100&c=15344031834614605528&mkt=en-us",
           "published": "Wed, 30 Sep 2026 23:15:00 GMT",
           "description": "会怎样影响电池成本和新能源车价格呢？旺季到来，为什么碳酸锂还处在下跌的路上呢？碳酸锂期货又跌了这么多。 9月28日主力合约2701延续下行趋势，当日跌幅达到5.69%，价格跌破12万元/吨，刷新年内低点。现货市场也呈下跌态势。富宝资讯显示，截至9月28日全国电池级碳酸锂市场均价为12.24万元/吨，较8月末下降了21.81%。 但是从更长时间来看该价格仍然比去年同期高出了67.44%。同品种来说, ..."
         },
         {
-          "title": "4家磷酸铁锂龙头逆势减产 为争夺碳酸锂定价权？ 业内呼吁：产业链 ...",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202512293604517664.html&c=8791754235966575200&mkt=en-us",
-          "published": "Mon, 29 Dec 2025 09:45:00 GMT",
-          "description": "2025年末，行业供不应求之际，4家磷酸铁锂头部企业集体减产，进行为期1个月的检修。除德方纳米未披露减产规模外，另外3家共预计最多减产6万吨。 近日，多位分析师与业内人士在接受《每日经济新闻》记者（以下简称“每经记者”）采访时表示，磷酸铁锂 ..."
-        },
-        {
-          "title": "近半年价格“腰斩” 碳酸锂市场分歧仍显著",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-11-06%2fdoc-inixucsw8266634.shtml&c=4289188137141203070&mkt=en-us",
-          "published": "Thu, 05 Nov 2026 16:00:00 GMT",
-          "description": "11月5日，碳酸锂主力合约盘中一度上涨6.29%，截至收盘上涨3.64%，报9.158万元/吨。此前，该合约已连续多日回调，相较年内高点价格已经“腰斩”。 碳酸锂价格前期为何大幅回调？供需格局将如何演变？后市价格将走向何方？上海证券报记者采访多位业内人士，试图寻找答案。 5月13日，碳酸锂主力合约盘中触及20.984万元/吨，创下本轮行情阶段性高点。当时市场乐观情绪浓厚，有机构判断，“这波碳酸锂有 ..."
-        },
-        {
-          "title": "检修减产 VS 产能释放！碳酸锂反弹，拐点来了吗？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2frelnews%2fcn%2f2026-08-17%2fdoc-ininreap6995238.shtml&c=7343876643439452091&mkt=en-us",
-          "published": "Mon, 17 Aug 2026 00:24:00 GMT",
-          "description": "碳酸锂价格反弹的背后，是供需两端预期的博弈。多方机构研判，当前市场处于紧平衡格局，短期价格走势将取决于现货供给的实际兑现。 经历前期大幅回调后，近期，碳酸锂市场迎来反弹迹象，吨价重返15万元关口。 期现货双双逼近15万元关口 期货市场表现 ..."
-        },
-        {
           "title": "碳酸锂跌到8万，锂矿老板为何还在扩产",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261120%2fc682036936.shtml&c=2864046565552289948&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261120%2fc682036936.shtml&c=2864046565552289948&mkt=en-us",
           "published": "Thu, 19 Nov 2026 11:39:00 GMT",
           "description": "正文：碳酸锂价格从2022年高点一路下行，到2024年下半年，市场上已经能看到每吨8万元左右的报价。按常理，这个价格已经跌破了不少锂矿项目的成本线，行业应该进入减产、出清、收缩的阶段。但实际情况是，江西、四川、青海、西藏多个锂矿和盐湖项目仍 ..."
         },
         {
-          "title": "碳酸锂供应延续增长 价格重心面临下移",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6da5d24985817a1a5e0261ad7b&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611093925754412.html&c=5570682422315852562&mkt=en-us",
-          "published": "Mon, 09 Nov 2026 00:06:00 GMT",
-          "description": "近期，在江西头部矿山复产预期及需求旺季不旺的影响下，碳酸锂价格呈震荡下跌走势。 近期，在江西头部矿山复产预期及需求旺季不旺的影响下，碳酸锂价格呈震荡下跌走势。 锂矿石供应有所恢复 据澳大利亚矿山最新公告，除Mt Holland、Kathleen Valley和Mt Marion ..."
+          "title": "六氟磷酸锂 | 需求跟进不足 市场博弈加剧",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107179831_559891&c=9782325089708277176&mkt=en-us",
+          "published": "Fri, 27 Nov 2026 06:53:00 GMT",
+          "description": "本周国内六氟磷酸锂市场延续下行趋势，整体交投氛围清淡，主流商谈难以放量。本周价格下行趋势虽仍在，但下跌节奏较前期有所放缓。这与在产企业下调生产负荷、收紧低价货源供应的操作相关，但需求端缺乏托底，价格反弹的条件并不具备，市场价格在弱势中缓慢下探。 原料碳酸锂本周价格继续下跌，是压制六氟磷酸锂行情的核心因素。锂盐价格走弱，一方面使六氟的理论成本线下移，为价格下调提供了空间；另一方面强化了市场对后市的看 ..."
+        },
+        {
+          "title": "近半年价格“腰斩” 碳酸锂市场分歧仍显著",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-11-06%2fdoc-inixucsw8266634.shtml&c=4289188137141203070&mkt=en-us",
+          "published": "Thu, 05 Nov 2026 16:00:00 GMT",
+          "description": "11月5日，碳酸锂主力合约盘中一度上涨6.29%，截至收盘上涨3.64%，报9.158万元/吨。此前，该合约已连续多日回调，相较年内高点价格已经“腰斩”。 碳酸锂价格前期为何大幅回调？供需格局将如何演变？后市价格将走向何方？上海证券报记者采访多位业内人士，试图寻找答案。 5月13日，碳酸锂主力合约盘中触及20.984万元/吨，创下本轮行情阶段性高点。当时市场乐观情绪浓厚，有机构判断，“这波碳酸锂有 ..."
+        },
+        {
+          "title": "4家磷酸铁锂龙头逆势减产 为争夺碳酸锂定价权？ 业内呼吁：产业链 ...",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202512293604517664.html&c=8791754235966575200&mkt=en-us",
+          "published": "Mon, 29 Dec 2025 09:45:00 GMT",
+          "description": "2025年末，行业供不应求之际，4家磷酸铁锂头部企业集体减产，进行为期1个月的检修。除德方纳米未披露减产规模外，另外3家共预计最多减产6万吨。 近日，多位分析师与业内人士在接受《每日经济新闻》记者（以下简称“每经记者”）采访时表示，磷酸铁锂 ..."
+        },
+        {
+          "title": "【有色早评】Nyrstar将关停荷兰Budel工厂，锌价提振上行",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2ffinance.sina.com.cn%2fmoney%2ffuture%2froll%2f2026-11-27%2fdoc-inkacqym1103798.shtml&c=13561821987016492788&mkt=en-us",
+          "published": "Fri, 27 Nov 2026 00:29:00 GMT",
+          "description": "总体来说，短期地缘仍然趋向升级，油价存在反弹风险。美联储官员密集鹰派发言下，年内加息预期仍存，宏观环境仍偏空。Nyrstar将于11月30日起关停荷兰Budel工厂的锌生产，涉及产能30万吨，供应端存下行预期，受此消息提振 锌价 ( 23735, -630.00, -2.59%) 上行。"
+        },
+        {
+          "title": "中信证券：锂盐库存数据大幅波动 锂价已经超跌",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bb900204128ac280e48f422020a&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202609083867359870.html&c=17661639319886697013&mkt=en-us",
+          "published": "Tue, 08 Sep 2026 01:01:00 GMT",
+          "description": "【中信证券：锂盐库存数据大幅波动 锂价已经超跌】中信证券研报指出，上周锂价大幅下跌，主要系SMM碳酸锂库存统计口径及样本调整引发的周度库存大幅增加所致，并非行业基本面实质性恶化。我们预计9月锂电排产回暖带动需求增量可观，海外供应端增量不 ..."
         }
       ],
       "warning": "RSS搜索结果只能作为线索，不能直接作为真实开工率。",
       "fallback_items": [
-        {
-          "title": "检修减产 VS 产能释放！碳酸锂反弹，拐点来了吗？ - 电子工程专辑EE Times China",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUWd3eV96bVVzS1JOYmdneHNZMkdWWnBnRll1aDZMVVZxYWhmVm0yNDBzYk9kS2x1dUNraGZwWHVuWGxDUDY0VEo4RTBNZ2oySjJB?oc=5",
-          "published": "Sun, 16 Aug 2026 07:00:00 GMT",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUWd3eV96bVVzS1JOYmdneHNZMkdWWnBnRll1aDZMVVZxYWhmVm0yNDBzYk9kS2x1dUNraGZwWHVuWGxDUDY0VEo4RTBNZ2oySjJB?oc=5\" target=\"_blank\">检修减产 VS 产能释放！碳酸锂反弹，拐点来了吗？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">电子工程专辑EE Times China</font>"
-        },
-        {
-          "title": "津巴布韦暂停锂矿出口，影响有多大？ - 华尔街见闻",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaW82RGgybUJleGxCa0w3dVplVU02YXpMclhjTURZTThmYklFZncxTzl4V25mWTVid283NDBCb3J5dm5lSmFKSHRHUkRfd2hVTl9R?oc=5",
-          "published": "Thu, 26 Feb 2026 08:00:00 GMT",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaW82RGgybUJleGxCa0w3dVplVU02YXpMclhjTURZTThmYklFZncxTzl4V25mWTVid283NDBCb3J5dm5lSmFKSHRHUkRfd2hVTl9R?oc=5\" target=\"_blank\">津巴布韦暂停锂矿出口，影响有多大？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华尔街见闻</font>"
-        },
-        {
-          "title": "【界面】多空交织涨跌反复，碳酸锂短期看涨至20万元 - 钢铁网",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTERETFdoNFNzaUpfSXplbFMzYm96ZXl0VVQxenBGZ1NGak5ueGtTSDV2Tm11eEZCVDZaOS0xYnhybWZFa3RBeUdycXlIcDA3Q0QzWU14WnU2VGllT2dCb0VUaTN1UXM4YVE?oc=5",
-          "published": "Thu, 16 Apr 2026 07:00:00 GMT",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTERETFdoNFNzaUpfSXplbFMzYm96ZXl0VVQxenBGZ1NGak5ueGtTSDV2Tm11eEZCVDZaOS0xYnhybWZFa3RBeUdycXlIcDA3Q0QzWU14WnU2VGllT2dCb0VUaTN1UXM4YVE?oc=5\" target=\"_blank\">【界面】多空交织涨跌反复，碳酸锂短期看涨至20万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">钢铁网</font>"
-        },
         {
           "title": "锂价持续下探，行业谋求破局 - 人民日报",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnp1OFZteFJGVlpYanJpY2NfTnhKSEZNR2RKODl0aG5TLTAya0NTb0M3WmJaWEQ0dUtxejl0S1JhSU1xbjh3bDEwYnVLY2R0SWhuRDhTSUV0cXJTR0VPOGNFX2I1YTA5OTBjZXp0dUZoMkJOS3BDeU1OczhBc0hGWDlB?oc=5",
@@ -814,10 +796,28 @@
           "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnp1OFZteFJGVlpYanJpY2NfTnhKSEZNR2RKODl0aG5TLTAya0NTb0M3WmJaWEQ0dUtxejl0S1JhSU1xbjh3bDEwYnVLY2R0SWhuRDhTSUV0cXJTR0VPOGNFX2I1YTA5OTBjZXp0dUZoMkJOS3BDeU1OczhBc0hGWDlB?oc=5\" target=\"_blank\">锂价持续下探，行业谋求破局</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民日报</font>"
         },
         {
-          "title": "行业观察|碳酸锂价格逼近氢氧化锂 锂盐供需或进入“白热化”阶段 - 财联社电报",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PQVlrQUJKRE12STJfRGp0QUUyeXRacU5Ca2N2M3gwR09MVk9SeThqOVJ6bVd3dVREZHNMcTBXRHRZMzFP?oc=5",
-          "published": "Sun, 12 Sep 2021 07:00:00 GMT",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE9PQVlrQUJKRE12STJfRGp0QUUyeXRacU5Ca2N2M3gwR09MVk9SeThqOVJ6bVd3dVREZHNMcTBXRHRZMzFP?oc=5\" target=\"_blank\">行业观察|碳酸锂价格逼近氢氧化锂 锂盐供需或进入“白热化”阶段</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社电报</font>"
+          "title": "检修减产 VS 产能释放！碳酸锂反弹，拐点来了吗？ - 电子工程专辑EE Times China",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUWd3eV96bVVzS1JOYmdneHNZMkdWWnBnRll1aDZMVVZxYWhmVm0yNDBzYk9kS2x1dUNraGZwWHVuWGxDUDY0VEo4RTBNZ2oySjJB?oc=5",
+          "published": "Sun, 16 Aug 2026 07:00:00 GMT",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUWd3eV96bVVzS1JOYmdneHNZMkdWWnBnRll1aDZMVVZxYWhmVm0yNDBzYk9kS2x1dUNraGZwWHVuWGxDUDY0VEo4RTBNZ2oySjJB?oc=5\" target=\"_blank\">检修减产 VS 产能释放！碳酸锂反弹，拐点来了吗？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">电子工程专辑EE Times China</font>"
+        },
+        {
+          "title": "国内碳酸锂供应大幅过剩 全年产量或同比增四成 - 财新网",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhTTZzcVJxRnR4SlZQc3NDSER4NnBvVWs4M0F1dVJsRjBxZ0tCaTBkaTBfZGQxSjRJRE1qTFJsUm1VZV9IMjM3bjNZUHlQTVFMcEdQd0dUNjl1bmsy?oc=5",
+          "published": "Wed, 31 Jul 2024 07:00:00 GMT",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhTTZzcVJxRnR4SlZQc3NDSER4NnBvVWs4M0F1dVJsRjBxZ0tCaTBkaTBfZGQxSjRJRE1qTFJsUm1VZV9IMjM3bjNZUHlQTVFMcEdQd0dUNjl1bmsy?oc=5\" target=\"_blank\">国内碳酸锂供应大幅过剩 全年产量或同比增四成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财新网</font>"
+        },
+        {
+          "title": "碳酸锂：盐厂减产预期落空锂盐期价跌破MA20_投资报告 - 证券之星",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43WFdob3I0M0lHRGo0R25FMjNrX2EyRFQ3TzNiNXlrYUVZeVNSTDlnZExKWDNhQmdwX3JXUDBVWk5jUzVvSWFrX2dvUXA3dUFNMk5GS1g3dnFzNkpSSnhTekdycFM?oc=5",
+          "published": "Fri, 29 Aug 2025 07:00:00 GMT",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE43WFdob3I0M0lHRGo0R25FMjNrX2EyRFQ3TzNiNXlrYUVZeVNSTDlnZExKWDNhQmdwX3JXUDBVWk5jUzVvSWFrX2dvUXA3dUFNMk5GS1g3dnFzNkpSSnhTekdycFM?oc=5\" target=\"_blank\">碳酸锂：盐厂减产预期落空锂盐期价跌破MA20_投资报告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>"
+        },
+        {
+          "title": "全球最大锂矿将减产并更改定价模式，中国锂盐商正夺回澳矿定价权 - 华尔街见闻",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ea1JnUjdyT0tuM215WndKWFRDWjBlT1FDMVFYcmQzZjhPSlc0dE4wTWlNbi1uTnF2SGRYMTJ3cWtVZmsyQmRyUHhPNmtoa1hSNGRz?oc=5",
+          "published": "Mon, 29 Jan 2024 08:00:00 GMT",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ea1JnUjdyT0tuM215WndKWFRDWjBlT1FDMVFYcmQzZjhPSlc0dE4wTWlNbi1uTnF2SGRYMTJ3cWtVZmsyQmRyUHhPNmtoa1hSNGRz?oc=5\" target=\"_blank\">全球最大锂矿将减产并更改定价模式，中国锂盐商正夺回澳矿定价权</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华尔街见闻</font>"
         }
       ]
     },
@@ -825,67 +825,67 @@
       "status": "discovery_only",
       "source": "Bing News",
       "source_url": "https://www.bing.com/news/search?q=%E7%A2%B3%E9%85%B8%E9%94%82%20%E4%BB%B7%E6%A0%BC%20%E6%9C%9F%E8%B4%A7%20%E7%8E%B0%E8%B4%A7&format=rss&setlang=zh-hans",
-      "retrieved_at": "2026-11-27T19:35:09.839817+00:00",
+      "retrieved_at": "2026-11-28T18:21:46.258734+00:00",
       "items": [
         {
           "title": "持仓资金较峰值回落331亿元 碳酸锂期货、现货再创年内新低",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fmoney%2f%25E6%258A%2595%25E8%25B5%2584%2f%25E6%258C%2581%25E4%25BB%2593%25E8%25B5%2584%25E9%2587%2591%25E8%25BE%2583%25E5%25B3%25B0%25E5%2580%25BC%25E5%259B%259E%25E8%2590%25BD331%25E4%25BA%25BF%25E5%2585%2583-%25E7%25A2%25B3%25E9%2585%25B8%25E9%2594%2582%25E6%259C%259F%25E8%25B4%25A7-%25E7%258E%25B0%25E8%25B4%25A7%25E5%2586%258D%25E5%2588%259B%25E5%25B9%25B4%25E5%2586%2585%25E6%2596%25B0%25E4%25BD%258E%2far-AA2ihqS3&c=10007555512873555943&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E6%258C%2581%25E4%25BB%2593%25E8%25B5%2584%25E9%2587%2591%25E8%25BE%2583%25E5%25B3%25B0%25E5%2580%25BC%25E5%259B%259E%25E8%2590%25BD331%25E4%25BA%25BF%25E5%2585%2583-%25E7%25A2%25B3%25E9%2585%25B8%25E9%2594%2582%25E6%259C%259F%25E8%25B4%25A7-%25E7%258E%25B0%25E8%25B4%25A7%25E5%2586%258D%25E5%2588%259B%25E5%25B9%25B4%25E5%2586%2585%25E6%2596%25B0%25E4%25BD%258E%2far-AA2ihqS3&c=11699626738145989514&mkt=en-us",
           "published": "Thu, 26 Nov 2026 03:16:51 GMT",
           "description": "格隆汇11月26日｜据21财经，锂盐产品价格续创年内新低。11月26日，碳酸锂期货主力2701合约再次下跌3.16%，最新价降至8.16万元/吨，同日国内电池级碳酸锂现货平均价降至8.5万元/吨。“下游12月排产环比预期下滑，随着旺季结束，需求淡季将主导年前的需求端。”信达期货当天分析指出，市场对于环比降幅还存在一定的预期差，即12月可能存在下滑幅度更加显著的情况。 除了行业供需关系的变化因素外， ..."
         },
         {
+          "title": "本周碳酸锂价格继续下行，期货主力合约收盘8.422万元/吨！",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-11-27%2fdoc-inkaenea7821543.shtml&c=11091852527951777142&mkt=en-us",
+          "published": "Fri, 27 Nov 2026 01:07:00 GMT",
+          "description": "电池工业网讯  11月27日，碳酸锂期货主力合约lc2701收盘价8.422万元/吨，较上周五下跌7.21 %；现货价格同步下跌，电碳报价8.44万元/吨，较上周五下跌7.76%。受刚果（金）暂停钴出口政策影响，电解钴报价34.25万元/吨，较上周五上涨28.04%。受此影响，本周碳酸锂相关上下游材料以下跌为主，电解钴相关产品三元、钴酸锂正极材料同步上涨。"
+        },
+        {
           "title": "碳酸锂期货2701合约价格较5月份高点跌超50% 市场继续“看空”情绪浓厚",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-10-12%2fdoc-iniuypex5300182.shtml&c=7978884430622889490&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-10-12%2fdoc-iniuypex5300182.shtml&c=7978884430622889490&mkt=en-us",
           "published": "Mon, 12 Oct 2026 12:41:00 GMT",
           "description": "近期，碳酸锂期货价格持续大幅下跌，引发市场关注。截至10月12日收盘，碳酸锂期货2701合约跌11.79%，报收104740元/吨，跌破11 ..."
         },
         {
+          "title": "碳酸锂价格再创年内新低",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2fm.163.com%2fnews%2farticle%2fLCMSVD3005199NPP.html&c=7337527064999197650&mkt=en-us",
+          "published": "Thu, 26 Nov 2026 15:46:00 GMT",
+          "description": "反映到价格端，今年9月、10月，碳酸锂期货加权合约分别下跌26.37%、25.51%，月度跌幅较此前明显放大。并且受到近期市场对12月电池排产进一步下调的预期影响，碳酸锂期货、现货再次出现破位下跌走势。"
+        },
+        {
           "title": "碳酸锂期货跌破12万，单月跌21.81%，旺季为何不旺？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260930A03PK100&c=15344031834614605528&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260930A03PK100&c=15344031834614605528&mkt=en-us",
           "published": "Wed, 30 Sep 2026 23:15:00 GMT",
           "description": "会怎样影响电池成本和新能源车价格呢？旺季到来，为什么碳酸锂还处在下跌的路上呢？碳酸锂期货又跌了这么多。 9月28日主力合约2701延续下行趋势，当日跌幅达到5.69%，价格跌破12万元/吨，刷新年内低点。现货市场也呈下跌态势。富宝资讯显示，截至9月28日全国电池级碳酸锂市场均价为12.24万元/吨，较8月末下降了21.81%。 但是从更长时间来看该价格仍然比去年同期高出了67.44%。同品种来说, ..."
         },
         {
-          "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元关口",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611103927489876.html&c=1003170827980472878&mkt=en-us",
-          "published": "Tue, 10 Nov 2026 10:47:00 GMT",
-          "description": "11月10日，国内 期货 市场碳酸 锂 主力合约价格收于87100元/吨，单日跌幅近3%。此前在11月4日，该主力合约价格一度触及86360元/吨的年内低点，较今年5月中旬209840元/吨的高点已跌去近六成。"
-        },
-        {
-          "title": "碳酸锂，重挫超7%！三个月跌近50%，发生了什么？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-25%2fdoc-inizxpkp4347646.shtml%3fr%3d0%26tr%3d12&c=766442222102497076&mkt=en-us",
-          "published": "Wed, 25 Nov 2026 05:53:00 GMT",
-          "description": "广发期货研报显示，上周碳酸锂产量小幅回落，锂辉石部分产线检修降低开工，大厂复产云母产量有所增加，近期盐湖受气温影响小减，11月预计供应端仍维持小幅环增预期。需求中短期维持韧性，但旺季下游排产较前期预期整体下调，主流电池厂爬量未及预期，正极订单有减量体感，11月下游排产预计环比变动不大。目前多家机构给出的社会库存整体仍维持去化趋势，不同统计口径下去库结构分化，整体以中下游带动为主；仓单维持偏低水平。"
-        },
-        {
           "title": "大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩 ...",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202610123892999940.html&c=7557301353587225829&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202610123892999940.html&c=7557301353587225829&mkt=en-us",
           "published": "Mon, 12 Oct 2026 13:57:00 GMT",
           "description": "9月以来碳酸锂期货延续单边下行态势，10月12日碳酸锂期货2701合约盘面再度大幅下挫，盘中下探至104680元/吨，收盘报104740元 ..."
         },
         {
-          "title": "碳酸锂期货今日上市，国内锂价锚终于定下了",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2fwww.36kr.com%2fp%2f2353353376671235&c=3860400992213681695&mkt=en-us",
-          "published": "Thu, 20 Jul 2023 17:00:00 GMT",
-          "description": "今年，中国的锂盐厂商也借着四月中旬国内碳酸锂景气度的一波回升开始了碳酸锂的拍卖。蓝科锂业和青海某盐湖企业都举行了小规模的碳酸锂拍卖会，且两次拍卖的最终价格都远超当日的现货价。"
+          "title": "碳酸锂期货跌破10万元／吨，万润新能套保“踩坑”，浮亏近亿元",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261016A0D57Z00&c=7319446816310309774&mkt=en-us",
+          "published": "Fri, 16 Oct 2026 13:25:00 GMT",
+          "description": "湖北万润新能源科技股份有限公司（下称“万润新能”，688275.SH）近日公告称，公司碳酸锂套期保值业务浮亏9385万元，占最近一年净利润绝对值的20.48%。10月16日，飞思财经总经理石金鹏告诉《华夏时报》记者，“近期碳酸锂期货价格持续下行，公司大概率是买 ..."
         },
         {
-          "title": "提前交易悲观预期，碳酸锂期货逼近10万元/吨 | 行业风向标",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261013A0BWVK00&c=10293046876436246183&mkt=en-us",
-          "published": "Tue, 13 Oct 2026 12:31:00 GMT",
-          "description": "连续8根周K阴线后，碳酸锂期货价格已经无限逼近10万元/吨，较今年5月中旬的20万元/吨腰斩。尤其10月12日跌超10%并13日再下挫 ..."
+          "title": "热点 | 金属期货大面积飘绿 碳酸锂主力合约重挫逼近83000关口",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611253939376059.html&c=14085876686422561163&mkt=en-us",
+          "published": "Wed, 25 Nov 2026 02:31:00 GMT",
+          "description": "五矿期货指出，碳酸锂期现价格继续回落，期货跌幅明显大于现货，MMLC现货指数较主力合约升水扩大至1280元/吨。盘面下跌同时持仓量小幅增加，显示空头资金继续介入。基本面来看，供给端产能逐步复产，供应回升压力增加；需求端正极材料排产环比下降，下游采购以刚需为主；库存仍在去化，但去库幅度明显收窄。贸易市场升水下降，反映现货采购积极性仍然有限。预计碳酸锂延续震荡偏弱，主力合约参考运行区间85000—92 ..."
         },
         {
           "title": "碳酸锂期货大跌近12%，价格逼近10万元关口！旺季行情为何突然熄火？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2fstock.stockstar.com%2fIG2026101300005629.shtml&c=10545603383484914293&mkt=en-us",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2fstock.stockstar.com%2fIG2026101300005629.shtml&c=10545603383484914293&mkt=en-us",
           "published": "Tue, 13 Oct 2026 00:14:00 GMT",
           "description": "（原标题：碳酸锂期货大跌近12%，价格逼近10万元关口！旺季行情为何突然熄火？） 碳酸锂价格再度遭遇重挫。 10月12日 ..."
         },
         {
-          "title": "碳酸锂价格为何涨不起来？",
-          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b09db6dde3b4c6583cdeef5d978764a&url=https%3a%2f%2fwww.stcn.com%2farticle%2fdetail%2f4199484.html&c=15608351104730116146&mkt=en-us",
-          "published": "Sat, 26 Sep 2026 01:05:00 GMT",
-          "description": "短暂回暖之后，碳酸锂期价再度掉头下行。9月24日碳酸锂期货价格大幅走弱，主力合约LC2701盘中刷新阶段性低点，报收124420元 ..."
+          "title": "氢氧化锂期货挂牌上市，新能源期货品种补上关键“拼图”",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b1bbaf0e04c86b97d1cd9d042bd68&url=https%3a%2f%2fwww.sohu.com%2fa%2f1106952587_122014422&c=14587307541237280398&mkt=en-us",
+          "published": "Thu, 26 Nov 2026 23:12:00 GMT",
+          "description": "11月26日，广州期货交易所（下称“广期所”）氢氧化锂期货正式挂牌交易，首批上市合约为LI2706至LI2711，氢氧化锂期权于11月27日上市。 截至当日收盘，氢氧化锂期货主力合约LI2706报69600元/吨，较挂牌基准价75000元/吨下跌7.20%；全天成交7.55万手，持仓量1.03万手，成交额53.50亿元。 业内将氢氧化锂期货视为锂电产业链风险管理体系的重要补充。中国有色金属工业协会 ..."
         }
       ],
       "warning": "RSS搜索结果只能作为线索，不能直接作为真实开工率。",
