@@ -1,0 +1,1004 @@
+{
+  "title": "锂矿自动化情报日报｜2026-12-10 09:02",
+  "generated_at": "2026-12-10T09:02:00.391741+08:00",
+  "markdown": "# 锂矿自动化情报日报｜2026-12-10 09:02\n\n## 一、分析结论\n\nDeepSeek 分析失败，已自动切换为本地规则模式。\n\n错误信息：401 Client Error: Unauthorized for url: https://api.deepseek.com/chat/completions\n\n> 本报告由本地规则引擎生成（未调用 AI 分析，仅展示真实采集数据）。\n\n### 碳酸锂期货（广期所）\n- 主力连续（LC0）：**83980.00 元/吨**\n- 当日变动：0.36%（相对昨结算价，期货标准口径）\n- 开盘：84000.00 ｜ 最高：84500.00 ｜ 最低：83820.00\n- 成交量：292023.00 手 ｜ 持仓量：6038.00 手\n- 行情日期：2026-12-10\n\n活跃合约（按持仓量）：\n- 碳酸锂2701：85940.00 元/吨（0.66%，持仓 5560.00 手）\n- 碳酸锂2709：84520.00 元/吨（0.96%，持仓 1213.00 手）\n- 碳酸锂2612：85700.00 元/吨（-0.09%，持仓 665.00 手）\n- 碳酸锂2703：83700.00 元/吨（0.55%，持仓 242.00 手）\n- 碳酸锂2706：83900.00 元/吨（0.38%，持仓 128.00 手）\n\n> 注：期货价格反映盘面预期，不等同于现货成交价；现货价未获得可靠公开源。\n\n### 锂矿板块行情\n- 天齐锂业：-- 元（--）\n- 赣锋锂业：-- 元（--）\n- 盐湖股份：-- 元（--）\n- 中矿资源：-- 元（--）\n- 永兴材料：-- 元（--）\n- 赣锋锂业H：19.18 港元（-1.74%）\n- ALB（美股）：$81.84（-2.23%）\n- SQM（美股）：$48.63（0.79%）\n- LAC（美股）：$1.20（-10.45%）\n- USD/CNH：6.67（-0.01%）\n\n### 官方供应端公告\n**PLS**（Pilbara Minerals（皮尔巴拉矿业））：\n- [2026-12-09] Ceasing to be a substantial holder \n- [2026-12-08] Ceasing to be a substantial holder \n- [2026-12-08] Change in substantial holding \n- [2026-12-07] Change in substantial holding \n**MIN**（Mineral Resources（矿产资源））：\n- [2026-12-08] Change in substantial holding \n- [2026-12-08] Supreme Court decision on channel charge \n- [2026-12-08] Becoming a substantial holder \n- [2026-12-07] Change in substantial holding \n**IGO**（IGO Limited（天齐澳洲合资方））：\n- [2026-12-09] Update on Tianqi Tax Audit 🔴敏感\n- [2026-12-09] Change of Director's Interest Notice \n- [2026-12-08] Notification regarding unquoted securities - IGO \n- [2026-12-06] IGO Completes Nova Divestment to Global Lithium \n**LTR**（Lithium Plus Minerals）：\n- [2026-12-04] S&P DJI Announces December 2026 Quarterly Rebalance 🔴敏感\n- [2026-12-01] Appendix 3Y - Tony Ottaviano \n- [2026-12-01] Notification regarding unquoted securities - LTR \n- [2026-11-26] Results of 2026 Annual General Meeting \n**CXO**（Core Lithium（核心锂业））：\n- [2026-12-07] Chief Financial Officer Resignation \n- [2026-11-29] Exceptional High-Grade Lithium Intersection at Blackbeard 🔴敏感\n- [2026-11-25] New Constitution \n- [2026-11-25] Results of 2026 Annual General Meeting \n\n### 宏观（FOMC）\n- January 27-28：past\n- March 17-18*：past\n- April 28-29：past\n- June 16-17*：past\n- July 28-29：past\n- September 15-16*：past\n- October 27-28：past\n- December 8-9*：past\n- January 26-27：upcoming\n- March 16-17：upcoming\n- April 27-28：upcoming\n- June 8-9：upcoming\n- July 27-28：upcoming\n- September 14-15：upcoming\n- October 26-27：upcoming\n- November 16-17：upcoming\n\n### 信号与风险\n\n- 行动建议：🟡 观望：暂无明显单边信号。\n\n- 数据健康度：锂价:OK | A股:missing | ASX公告:5/5 IR:1/2 | 汇率:OK\n\n\n## 二、数据真实性规则\n\n- 实际开工率没有来源就显示缺失。\n- 预测排产不能作为实际生产数据。\n- 境外减产必须寻找官方来源。\n- 期货价格不能等同现货价格。\n- USD/CNH 作为离岸人民币指标。\n- FOMC 以美联储官方信息为准。\n- AI 不得自行补充数据。\n",
+  "snapshot": {
+    "meta": {
+      "generated_at": "2026-12-10T09:01:52.032878+08:00",
+      "timezone": "Asia/Shanghai",
+      "mode": "daily",
+      "system_version": "3.0"
+    },
+    "lithium": {
+      "carbonate_futures": {
+        "status": "confirmed",
+        "source": "新浪财经-广期所碳酸锂期货",
+        "source_url": "https://finance.sina.com.cn/futures/quotes/LC0.shtml",
+        "retrieved_at": "2026-12-10T01:01:53.433860+00:00",
+        "main_contract": {
+          "contract": "碳酸锂连续",
+          "open": 84000.0,
+          "high": 84500.0,
+          "low": 83820.0,
+          "close": null,
+          "last": 83980.0,
+          "settle": null,
+          "prev_settle": 83680.0,
+          "volume": 292023.0,
+          "open_interest": 6038.0,
+          "product": "碳酸锂",
+          "date": "2026-12-10",
+          "is_main": true,
+          "change_pct": 0.35850860420650094
+        },
+        "top_contracts": [
+          {
+            "contract": "碳酸锂2701",
+            "open": 86500.0,
+            "high": 86520.0,
+            "low": 85860.0,
+            "close": null,
+            "last": 85940.0,
+            "settle": null,
+            "prev_settle": 85380.0,
+            "volume": 208863.0,
+            "open_interest": 5560.0,
+            "product": "碳酸锂",
+            "date": "2026-12-10",
+            "is_main": false,
+            "change_pct": 0.65589130944015
+          },
+          {
+            "contract": "碳酸锂2709",
+            "open": 83140.0,
+            "high": 85200.0,
+            "low": 83000.0,
+            "close": 84520.0,
+            "last": 84520.0,
+            "settle": 84320.0,
+            "prev_settle": 83720.0,
+            "volume": 3121.0,
+            "open_interest": 1213.0,
+            "product": "碳酸锂",
+            "date": "2026-12-09",
+            "is_main": false,
+            "change_pct": 0.9555661729574774
+          },
+          {
+            "contract": "碳酸锂2612",
+            "open": 85200.0,
+            "high": 85700.0,
+            "low": 85200.0,
+            "close": 85700.0,
+            "last": 85700.0,
+            "settle": 85300.0,
+            "prev_settle": 85780.0,
+            "volume": 2107.0,
+            "open_interest": 665.0,
+            "product": "碳酸锂",
+            "date": "2026-12-09",
+            "is_main": false,
+            "change_pct": -0.09326183259501049
+          },
+          {
+            "contract": "碳酸锂2703",
+            "open": 84260.0,
+            "high": 84300.0,
+            "low": 83560.0,
+            "close": null,
+            "last": 83700.0,
+            "settle": null,
+            "prev_settle": 83240.0,
+            "volume": 27006.0,
+            "open_interest": 242.0,
+            "product": "碳酸锂",
+            "date": "2026-12-10",
+            "is_main": false,
+            "change_pct": 0.5526189332051898
+          },
+          {
+            "contract": "碳酸锂2706",
+            "open": 84060.0,
+            "high": 84400.0,
+            "low": 83840.0,
+            "close": null,
+            "last": 83900.0,
+            "settle": null,
+            "prev_settle": 83580.0,
+            "volume": 33090.0,
+            "open_interest": 128.0,
+            "product": "碳酸锂",
+            "date": "2026-12-10",
+            "is_main": false,
+            "change_pct": 0.382866714525006
+          }
+        ],
+        "note": "价格为广期所碳酸锂期货结算行情，单位为元/吨；现货价未获得可靠公开源时，以主力期货价格作为价格锚。"
+      }
+    },
+    "market": {
+      "a_shares_lithium": {
+        "天齐锂业": {
+          "name": "天齐锂业",
+          "open": null,
+          "prev_close": 32.12,
+          "last": null,
+          "high": null,
+          "low": null,
+          "volume": 0.0,
+          "amount": null,
+          "date": "2026-12-10",
+          "time": "09:01:24",
+          "change_pct": null,
+          "label": "天齐锂业"
+        },
+        "赣锋锂业": {
+          "name": "赣锋锂业",
+          "open": null,
+          "prev_close": 33.1,
+          "last": null,
+          "high": null,
+          "low": null,
+          "volume": 0.0,
+          "amount": null,
+          "date": "2026-12-10",
+          "time": "09:01:15",
+          "change_pct": null,
+          "label": "赣锋锂业"
+        },
+        "盐湖股份": {
+          "name": "盐湖股份",
+          "open": null,
+          "prev_close": 23.76,
+          "last": null,
+          "high": null,
+          "low": null,
+          "volume": 0.0,
+          "amount": null,
+          "date": "2026-12-10",
+          "time": "09:01:09",
+          "change_pct": null,
+          "label": "盐湖股份"
+        },
+        "中矿资源": {
+          "name": "中矿资源",
+          "open": null,
+          "prev_close": 32.28,
+          "last": null,
+          "high": null,
+          "low": null,
+          "volume": 0.0,
+          "amount": null,
+          "date": "2026-12-10",
+          "time": "09:01:39",
+          "change_pct": null,
+          "label": "中矿资源"
+        },
+        "永兴材料": {
+          "name": "永兴材料",
+          "open": null,
+          "prev_close": 31.72,
+          "last": null,
+          "high": null,
+          "low": null,
+          "volume": 0.0,
+          "amount": null,
+          "date": "2026-12-10",
+          "time": "09:01:03",
+          "change_pct": null,
+          "label": "永兴材料"
+        }
+      },
+      "h_shares_lithium": {
+        "赣锋锂业H": {
+          "name": "赣锋锂业",
+          "open": 19.41,
+          "prev_close": 19.52,
+          "high": 19.47,
+          "low": 19.05,
+          "last": 19.18,
+          "change_pct": -1.742,
+          "change": -0.34,
+          "label": "赣锋锂业H"
+        }
+      },
+      "usd_cnh": {
+        "value": 6.6726,
+        "change_pct": -0.01,
+        "change": -0.0008,
+        "high": 6.6755,
+        "low": 6.6721,
+        "date": "2026-12-10",
+        "source": "新浪财经 离岸人民币",
+        "source_url": "https://finance.sina.com.cn/forex/",
+        "status": "confirmed",
+        "error": null
+      },
+      "us_stocks": {
+        "ALB": {
+          "symbol": "ALB",
+          "value": 81.84,
+          "change_pct": -2.2339027595269267,
+          "currency": "USD",
+          "market_state": null,
+          "exchange": "NYQ",
+          "source": "Yahoo Finance chart",
+          "source_url": "https://finance.yahoo.com/quote/ALB",
+          "status": "confirmed"
+        },
+        "SQM": {
+          "symbol": "SQM",
+          "value": 48.63,
+          "change_pct": 0.7875647668393835,
+          "currency": "USD",
+          "market_state": null,
+          "exchange": "NYQ",
+          "source": "Yahoo Finance chart",
+          "source_url": "https://finance.yahoo.com/quote/SQM",
+          "status": "confirmed"
+        },
+        "LAC": {
+          "symbol": "LAC",
+          "value": 1.2,
+          "change_pct": -10.44776119402986,
+          "currency": "USD",
+          "market_state": null,
+          "exchange": "NYQ",
+          "source": "Yahoo Finance chart",
+          "source_url": "https://finance.yahoo.com/quote/LAC",
+          "status": "confirmed"
+        }
+      }
+    },
+    "macro": {
+      "fomc": {
+        "source": "Federal Reserve",
+        "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "retrieved_at": "2026-12-10T01:01:55.633865+00:00",
+        "status": "confirmed",
+        "meetings": [
+          {
+            "month": "January",
+            "dates": "27-28",
+            "status": "past"
+          },
+          {
+            "month": "March",
+            "dates": "17-18*",
+            "status": "past"
+          },
+          {
+            "month": "April",
+            "dates": "28-29",
+            "status": "past"
+          },
+          {
+            "month": "June",
+            "dates": "16-17*",
+            "status": "past"
+          },
+          {
+            "month": "July",
+            "dates": "28-29",
+            "status": "past"
+          },
+          {
+            "month": "September",
+            "dates": "15-16*",
+            "status": "past"
+          },
+          {
+            "month": "October",
+            "dates": "27-28",
+            "status": "past"
+          },
+          {
+            "month": "December",
+            "dates": "8-9*",
+            "status": "past"
+          },
+          {
+            "month": "January",
+            "dates": "26-27",
+            "status": "upcoming"
+          },
+          {
+            "month": "March",
+            "dates": "16-17",
+            "status": "upcoming"
+          },
+          {
+            "month": "April",
+            "dates": "27-28",
+            "status": "upcoming"
+          },
+          {
+            "month": "June",
+            "dates": "8-9",
+            "status": "upcoming"
+          },
+          {
+            "month": "July",
+            "dates": "27-28",
+            "status": "upcoming"
+          },
+          {
+            "month": "September",
+            "dates": "14-15",
+            "status": "upcoming"
+          },
+          {
+            "month": "October",
+            "dates": "26-27",
+            "status": "upcoming"
+          },
+          {
+            "month": "November",
+            "dates": "16-17",
+            "status": "upcoming"
+          }
+        ],
+        "note": "会议时间以美联储官方FOMC页面为准。"
+      }
+    },
+    "official_supply": {
+      "ASX": {
+        "PLS": {
+          "code": "PLS",
+          "label": "Pilbara Minerals（皮尔巴拉矿业）",
+          "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/PLS/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
+          "retrieved_at": "2026-12-10T01:01:56.161371+00:00",
+          "status": "confirmed",
+          "announcements": [
+            {
+              "headline": "Ceasing to be a substantial holder",
+              "date": "2026-12-09T01:12:20.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "349KB"
+            },
+            {
+              "headline": "Ceasing to be a substantial holder",
+              "date": "2026-12-08T21:19:55.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "565KB"
+            },
+            {
+              "headline": "Change in substantial holding",
+              "date": "2026-12-08T08:37:57.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "1056KB"
+            },
+            {
+              "headline": "Change in substantial holding",
+              "date": "2026-12-07T07:17:37.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "256KB"
+            },
+            {
+              "headline": "Ceasing to be a substantial holder",
+              "date": "2026-12-07T04:55:21.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "370KB"
+            }
+          ]
+        },
+        "MIN": {
+          "code": "MIN",
+          "label": "Mineral Resources（矿产资源）",
+          "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/MIN/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
+          "retrieved_at": "2026-12-10T01:01:56.670615+00:00",
+          "status": "confirmed",
+          "announcements": [
+            {
+              "headline": "Change in substantial holding",
+              "date": "2026-12-08T07:50:32.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "203KB"
+            },
+            {
+              "headline": "Supreme Court decision on channel charge",
+              "date": "2026-12-08T05:07:46.000Z",
+              "type": "COMPANY ADMINISTRATION",
+              "price_sensitive": false,
+              "file_size": "150KB"
+            },
+            {
+              "headline": "Becoming a substantial holder",
+              "date": "2026-12-08T01:31:26.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "1556KB"
+            },
+            {
+              "headline": "Change in substantial holding",
+              "date": "2026-12-07T08:55:52.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "1050KB"
+            },
+            {
+              "headline": "Notification of cessation of securities - MIN",
+              "date": "2026-12-04T06:13:44.000Z",
+              "type": "ISSUED CAPITAL",
+              "price_sensitive": false,
+              "file_size": "8KB"
+            }
+          ]
+        },
+        "IGO": {
+          "code": "IGO",
+          "label": "IGO Limited（天齐澳洲合资方）",
+          "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/IGO/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
+          "retrieved_at": "2026-12-10T01:01:57.157852+00:00",
+          "status": "confirmed",
+          "announcements": [
+            {
+              "headline": "Update on Tianqi Tax Audit",
+              "date": "2026-12-09T22:40:35.000Z",
+              "type": "COMPANY ADMINISTRATION",
+              "price_sensitive": true,
+              "file_size": "151KB"
+            },
+            {
+              "headline": "Change of Director's Interest Notice",
+              "date": "2026-12-09T08:15:02.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "281KB"
+            },
+            {
+              "headline": "Notification regarding unquoted securities - IGO",
+              "date": "2026-12-08T06:44:52.000Z",
+              "type": "ISSUED CAPITAL",
+              "price_sensitive": false,
+              "file_size": "15KB"
+            },
+            {
+              "headline": "IGO Completes Nova Divestment to Global Lithium",
+              "date": "2026-12-06T22:16:45.000Z",
+              "type": "ASSET ACQUISITION & DISPOSAL",
+              "price_sensitive": false,
+              "file_size": "154KB"
+            },
+            {
+              "headline": "Change in substantial holding",
+              "date": "2026-12-01T08:22:25.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "1004KB"
+            }
+          ]
+        },
+        "LTR": {
+          "code": "LTR",
+          "label": "Lithium Plus Minerals",
+          "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/LTR/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
+          "retrieved_at": "2026-12-10T01:01:57.736329+00:00",
+          "status": "confirmed",
+          "announcements": [
+            {
+              "headline": "S&P DJI Announces December 2026 Quarterly Rebalance",
+              "date": "2026-12-04T06:37:19.000Z",
+              "type": "OTHER",
+              "price_sensitive": true,
+              "file_size": "109KB"
+            },
+            {
+              "headline": "Appendix 3Y - Tony Ottaviano",
+              "date": "2026-12-01T07:54:35.000Z",
+              "type": "SECURITY HOLDER DETAILS",
+              "price_sensitive": false,
+              "file_size": "192KB"
+            },
+            {
+              "headline": "Notification regarding unquoted securities - LTR",
+              "date": "2026-12-01T07:46:10.000Z",
+              "type": "ISSUED CAPITAL",
+              "price_sensitive": false,
+              "file_size": "32KB"
+            },
+            {
+              "headline": "Results of 2026 Annual General Meeting",
+              "date": "2026-11-26T08:26:43.000Z",
+              "type": "NOTICE OF MEETING",
+              "price_sensitive": false,
+              "file_size": "312KB"
+            },
+            {
+              "headline": "2026 Annual General Meeting Chair address and presentation",
+              "date": "2026-11-26T01:49:47.000Z",
+              "type": "PERIODIC REPORTS",
+              "price_sensitive": false,
+              "file_size": "10555KB"
+            }
+          ]
+        },
+        "CXO": {
+          "code": "CXO",
+          "label": "Core Lithium（核心锂业）",
+          "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/CXO/announcements?fields=code,announcement-date,date,file-type,headline,id,market-sensitive,page,price-sensitive,release-date,type,url",
+          "retrieved_at": "2026-12-10T01:01:58.342667+00:00",
+          "status": "confirmed",
+          "announcements": [
+            {
+              "headline": "Chief Financial Officer Resignation",
+              "date": "2026-12-07T21:42:10.000Z",
+              "type": "COMPANY ADMINISTRATION",
+              "price_sensitive": false,
+              "file_size": "123KB"
+            },
+            {
+              "headline": "Exceptional High-Grade Lithium Intersection at Blackbeard",
+              "date": "2026-11-29T21:36:28.000Z",
+              "type": "PROGRESS REPORT",
+              "price_sensitive": true,
+              "file_size": "784KB"
+            },
+            {
+              "headline": "New Constitution",
+              "date": "2026-11-25T03:00:37.000Z",
+              "type": "COMPANY ADMINISTRATION",
+              "price_sensitive": false,
+              "file_size": "1019KB"
+            },
+            {
+              "headline": "Results of 2026 Annual General Meeting",
+              "date": "2026-11-25T02:47:51.000Z",
+              "type": "NOTICE OF MEETING",
+              "price_sensitive": false,
+              "file_size": "135KB"
+            },
+            {
+              "headline": "2026 AGM Presentation",
+              "date": "2026-11-25T00:25:56.000Z",
+              "type": "PERIODIC REPORTS",
+              "price_sensitive": false,
+              "file_size": "1409KB"
+            }
+          ]
+        }
+      },
+      "ALB": {
+        "name": "Albemarle Investor Relations",
+        "source_url": "https://investors.albemarle.com/news-and-events/news/default.aspx",
+        "retrieved_at": "2026-12-10T01:01:58.540470+00:00",
+        "status": "confirmed",
+        "note": "IR页面多为动态渲染，若标题为空表示未能解析出新闻条目。",
+        "titles": [
+          {
+            "title": "https://www.albemarle.com/news",
+            "href": "https://www.albemarle.com/news"
+          },
+          {
+            "title": "News & Events",
+            "href": "https://investors.albemarle.com/news-and-events/default.aspx"
+          },
+          {
+            "title": "Quarterly Results",
+            "href": "https://investors.albemarle.com/financials/quarterly-results/default.aspx"
+          },
+          {
+            "title": "Annual Reports",
+            "href": "https://investors.albemarle.com/financials/annual-reports/default.aspx"
+          },
+          {
+            "title": "IRS Form 8937",
+            "href": "https://investors.albemarle.com/financials/IRS-Form-8937/default.aspx"
+          },
+          {
+            "title": "Board of Directors",
+            "href": "https://investors.albemarle.com/governance/board-of-directors/default.aspx"
+          },
+          {
+            "title": "Corporate Governance",
+            "href": "https://investors.albemarle.com/governance/corporate-governance/governance-documents/default.aspx"
+          },
+          {
+            "title": "Governance Documents",
+            "href": "https://investors.albemarle.com/governance/corporate-governance/governance-documents/default.aspx"
+          },
+          {
+            "title": "Code of Conduct",
+            "href": "https://investors.albemarle.com/governance/corporate-governance/code-of-conduct/default.aspx"
+          },
+          {
+            "title": "Integrity Helpline",
+            "href": "https://investors.albemarle.com/governance/corporate-governance/integrity-helpline/default.aspx"
+          }
+        ]
+      },
+      "SQM": {
+        "name": "SQM Investor Relations",
+        "source_url": "https://ir.sqm.com/news-events/news",
+        "status": "error",
+        "error": "403 Client Error: Forbidden for url: https://ir.sqm.com/news-events/news",
+        "titles": []
+      },
+      "verification_rule": "供应端减产信息只有在官方来源中找到原始证据后才允许标记为 VERIFIED。"
+    },
+    "industry": {
+      "battery_operating_rate": {
+        "status": "discovery_only",
+        "source": "Bing News",
+        "source_url": "https://www.bing.com/news/search?q=%E9%94%82%E7%94%B5%E6%B1%A0%20%E7%A2%B3%E9%85%B8%E9%94%82%20%E4%BB%B7%E6%A0%BC%20%E5%BC%80%E5%B7%A5%E7%8E%87&format=rss&setlang=zh-hans",
+        "retrieved_at": "2026-12-10T01:01:58.970074+00:00",
+        "items": [
+          {
+            "title": "旺季不旺！加权开工率降至66.2%！电池厂压力拉满",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-08%2fdoc-inkcmecm3045622.shtml&c=11214643916604275637&mkt=en-us",
+            "published": "Tue, 08 Dec 2026 06:22:00 GMT",
+            "description": "根据TD调研数据，预计12月中国锂电全市场（储能+动力+消费）总排产约266GWh，环比减少17.6%。全球市场动力+储能+消费类电池产量280GWh左右，环比减少17.9%。储能电芯排产占比38.1%，三元电芯排产占比14.2%，行业加权开工率66.2%。"
+          },
+          {
+            "title": "仓单退潮后锂价靠什么撑住 正极厂开工率才是底牌",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261209%2fc682718420.shtml&c=4970864001557661791&mkt=en-us",
+            "published": "Tue, 08 Dec 2026 21:49:00 GMT",
+            "description": "12月锂电排产预计环比下滑，铁锂厂开工回落，正极与电芯企业延续去库，电池级碳酸锂现货却周走高至8.7万元/吨。需求在收缩，价格在上涨。市场把这轮反弹读成澳洲高成本矿山停产、津巴布韦出口禁令传闻的供给收缩信号。但真正托住价格的，是期货仓单集中 ..."
+          },
+          {
+            "title": "碳酸锂跌回9万元！电池大厂排产下降消息压制锂价",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fwbstock%2f2026-11-11%2fdoc-iniyixya8497314.shtml&c=2304127247651481559&mkt=en-us",
+            "published": "Tue, 10 Nov 2026 22:27:00 GMT",
+            "description": "锂价没能守住9万元关口。11月10日，碳酸锂期货主力合约2701收报8.71万元/吨。近一个月，碳酸锂期货价格从12万元/吨以上快速下跌，盘中最低跌至8.64万元/吨。碳酸锂现货同步走弱，上海钢联数据显示，当日电池级碳酸锂早盘价为9.11万元/吨，为2026年新低，与今年5月中旬20.14万元/吨的高点相比，锂价已回撤约56%。 记者从业内了解到，触发碳酸锂近期下跌的消息来源于供需两端，一方面是2 ..."
+          },
+          {
+            "title": "碳酸锂8.7万元横盘 澳洲停矿与12月排产下滑谁先松动",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261209%2fc682711430.shtml&c=17030730130708448396&mkt=en-us",
+            "published": "Tue, 08 Dec 2026 18:12:00 GMT",
+            "description": "12月8日电池级碳酸锂周走高至8.7万元/吨，同一天研报却写着12月锂电排产环比下滑、正极与电芯企业延续去库。价格在涨，排产在降。更刺眼的是资金：碳酸锂期货持仓一周减3.9万手，成交减14.9万手。价格往上，仓位往下。图1：价格上、排产下、 ..."
+          },
+          {
+            "title": "碳酸锂，重挫超7%！三个月跌近50%，发生了什么？",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1106170805_122014422&c=9704288306015879038&mkt=en-us",
+            "published": "Wed, 25 Nov 2026 06:02:00 GMT",
+            "description": "11月25日，碳酸锂期货2701合约一度跌超8%。截至发稿，该合约跌幅7.5%，盘中探底至82620元/吨，刷新年内低点。 从9月初至今，碳酸锂价格自超16万元/吨的相对高点加速下落，三月间近乎腰斩。 广发期货研报显示，上周碳酸锂产量小幅回落，锂辉石部分产线检修降低开工，大厂复产云母产量有所增加，近期盐湖受气温影响小减，11月预计供应端仍维持小幅环增预期。需求中短期维持韧性，但旺季下游排产较前期预 ..."
+          },
+          {
+            "title": "锂业分会：8月国内碳酸锂价格小幅上涨 下游电池排产超出预期",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260921A04OVY00&c=17940665277057575747&mkt=en-us",
+            "published": "Mon, 21 Sep 2026 04:21:00 GMT",
+            "description": "智通财经APP获悉，9月21日，锂业分会发布2026年8月锂行业运行情况。2026年8月，碳酸锂价格小幅上涨，津巴布韦锂矿到港不及预期，部分企业停产检修，市场预期短期供应收紧。同时，下游电池排产超出预期，储能与动力电池同步拉动需求上涨。 2026年8月，国内 ..."
+          },
+          {
+            "title": "“金九”落空，碳酸锂价格跌至12万元关口，下游10月排产增速或放缓",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261002A036U000&c=3518862552114369802&mkt=en-us",
+            "published": "Fri, 02 Oct 2026 02:03:00 GMT",
+            "description": "根据多平台数据，目前电池级碳酸锂的送到成交价最低已跌破12万元/吨，均价则跌至12万元/吨出头。9月30日，上海钢联电池级 ..."
+          },
+          {
+            "title": "碳酸锂基本面矛盾并不突出 关注阶段性供需错配带来的结构性机会",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612103951645585.html&c=9647068627404761291&mkt=en-us",
+            "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+            "description": "2026年，碳酸锂期货价格出现典型的“倒V”走势。年初碳酸锂主力合约价格约125000元／吨，最高触及209880元／吨，最低下探至80580元／吨。上半年盘面交易逻辑为矿端扰动带来的供给收缩预期，价格持续冲高。三季度之后，随着全球锂盐产能的稳步释放，终端需求季节性转弱，市场交易主线转向供应宽松，价格持续回落。年末盘面价格围绕成本线震荡，多空博弈加剧。 从供给端来看，年末国内碳酸锂行业开工率维持高 ..."
+          },
+          {
+            "title": "锂矿供给放量，锂价还能撑住吗？2027年碳酸锂价格展望",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611263940623854.html&c=6027390536055563337&mkt=en-us",
+            "published": "Thu, 26 Nov 2026 08:19:00 GMT",
+            "description": "2026年5月中旬，电池级碳酸锂现货价格一度突破20万元/吨。此后，随着国内锂矿复产预期升温、海外矿石进口增加，以及市场对2027年供给放量的担忧加剧，锂价持续回落。截至11月24日，Mysteel电池级碳酸锂现货均价已降至约9.05万元/吨。 展望2027年，锂市场将进入一个新的供需博弈阶段。 供给端，澳大利亚矿山扩产复产、非洲锂资源开发以及国内江西锂云母矿山复产，将共同推动全球锂资源供应增长。"
+          },
+          {
+            "title": "碳酸锂俯冲10万元/吨，锂电材料加速震荡调整",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa06d59c49cab9f7b524aba6ee3a&url=https%3a%2f%2fnews.bjx.com.cn%2fhtml%2f20261029%2f1518094.shtml&c=2954716459121200908&mkt=en-us",
+            "published": "Thu, 29 Oct 2026 01:52:00 GMT",
+            "description": "近一年多来，锂电池材料价格走出了震荡起伏的“过山车”行情。碳酸锂、六氟磷酸锂、磷酸铁锂、电解液等核心材料，在2025年下半年至2026年上半年，经历了不同幅度的上涨，尤其是碳酸锂、六氟磷酸锂涨幅迅猛，但进入2026年三季度后价格普遍下行，整体进入 ..."
+          }
+        ],
+        "warning": "RSS搜索结果只能作为线索，不能直接作为真实开工率。",
+        "fallback_items": [
+          {
+            "title": "仓单退潮后锂价靠什么撑住 正极厂开工率才是底牌 - 同花顺",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IQ1FTN2lFSTFadlZ0VS1yZ1FNTUprSXhBc0V2SGJiMHZfcE1fNHlXSDRfdGxMRGRnVGg1ZkFmdmxhNzVKV2w3OGJPQUZmaUpLT0VuWUhMamJFdThJSFp0YQ?oc=5",
+            "published": "Wed, 09 Dec 2026 19:49:24 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IQ1FTN2lFSTFadlZ0VS1yZ1FNTUprSXhBc0V2SGJiMHZfcE1fNHlXSDRfdGxMRGRnVGg1ZkFmdmxhNzVKV2w3OGJPQUZmaUpLT0VuWUhMamJFdThJSFp0YQ?oc=5\" target=\"_blank\">仓单退潮后锂价靠什么撑住 正极厂开工率才是底牌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>"
+          },
+          {
+            "title": "旺季不旺！加权开工率降至66.2%！电池厂压力拉满 - 新浪财经",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUgyZlREZlVTNFphQmxuUVBaZkh3ZmhZU2pUaWJVMTB1dW1lTDJsZTVhS1djeW9yUTlHTG1IS21xU3RJWlJZakhVa1hxUU1reVFJaXNZd3ROdk1VLXRrZ3hzdzItd1V4NnV2eXRoN2doU0Y2VFNuMEhBdVUzSnAzWDhNQVJjbDA?oc=5",
+            "published": "Tue, 08 Dec 2026 06:22:06 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUgyZlREZlVTNFphQmxuUVBaZkh3ZmhZU2pUaWJVMTB1dW1lTDJsZTVhS1djeW9yUTlHTG1IS21xU3RJWlJZakhVa1hxUU1reVFJaXNZd3ROdk1VLXRrZ3hzdzItd1V4NnV2eXRoN2doU0Y2VFNuMEhBdVUzSnAzWDhNQVJjbDA?oc=5\" target=\"_blank\">旺季不旺！加权开工率降至66.2%！电池厂压力拉满</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>"
+          },
+          {
+            "title": "“行业库存仅一周”！六氟磷酸锂价格“淡季逆袭”单周涨超12% 业内预测仍存推涨空间 - 财联社",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wOGZkQ1U2MUU4aEt1aVZkM3FrX3d5QUpLa19KQVRoYTVTZDNZQnZlbzFSTXNiTW5nblE1aHcwM05jS3pINUhKRQ?oc=5",
+            "published": "Wed, 20 May 2026 11:35:20 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wOGZkQ1U2MUU4aEt1aVZkM3FrX3d5QUpLa19KQVRoYTVTZDNZQnZlbzFSTXNiTW5nblE1aHcwM05jS3pINUhKRQ?oc=5\" target=\"_blank\">“行业库存仅一周”！六氟磷酸锂价格“淡季逆袭”单周涨超12% 业内预测仍存推涨空间</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>"
+          },
+          {
+            "title": "电芯不再“一芯难求”，锂电会否成为下一个光伏？ - 维科号",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wc0JoSldmc05zeTZFWVVaM3A4THZmY0hyTHF5ZUI4MXBOSzZHaVZxcnE3Rmo3VjJWYUowT2NsWEVGdFlCSDdYbTlRZFBZdDFWdFVn?oc=5",
+            "published": "Thu, 16 Apr 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wc0JoSldmc05zeTZFWVVaM3A4THZmY0hyTHF5ZUI4MXBOSzZHaVZxcnE3Rmo3VjJWYUowT2NsWEVGdFlCSDdYbTlRZFBZdDFWdFVn?oc=5\" target=\"_blank\">电芯不再“一芯难求”，锂电会否成为下一个光伏？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">维科号</font>"
+          },
+          {
+            "title": "六氟磷酸锂价格“跌宕起伏”背后的真相：寡头垄断下的行业洗牌 - 华尔街见闻",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sQ0VCZy0teU9tb2xsLVB2TEMxN1J5TldBZ2lJLVAydVk1UWVyVXZmbVZKcmppdVNiVUZTZzVYc1hSUVNzUHIyV1AtWWYzUHZ4aUxV?oc=5",
+            "published": "Thu, 16 Apr 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sQ0VCZy0teU9tb2xsLVB2TEMxN1J5TldBZ2lJLVAydVk1UWVyVXZmbVZKcmppdVNiVUZTZzVYc1hSUVNzUHIyV1AtWWYzUHZ4aUxV?oc=5\" target=\"_blank\">六氟磷酸锂价格“跌宕起伏”背后的真相：寡头垄断下的行业洗牌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华尔街见闻</font>"
+          }
+        ]
+      },
+      "lithium_supply": {
+        "status": "discovery_only",
+        "source": "Bing News",
+        "source_url": "https://www.bing.com/news/search?q=%E9%94%82%E7%9B%90%20%E7%A2%B3%E9%85%B8%E9%94%82%20%E5%87%8F%E4%BA%A7%20%E4%BE%9B%E5%BA%94&format=rss&setlang=zh-hans",
+        "retrieved_at": "2026-12-10T01:01:59.506489+00:00",
+        "items": [
+          {
+            "title": "供需宽松压制现货价格，碳酸锂逼近成本线，锂盐进入底部博弈阶段",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2fwww.sohu.com%2fa%2f1107613267_121123923&c=12565840683238338352&mkt=en-us",
+            "published": "Sat, 28 Nov 2026 00:13:00 GMT",
+            "description": "2026 年 11 月 27 日，长江综合电池级碳酸锂（99.5%）均价 85000 元 / 吨，较上一交易日下跌 1000 元 / 吨；工业级碳酸锂（99.2%）均价 82000 元 / 吨，同步下调 1000 元 / 吨。期货盘面走出分化行情，碳酸锂主力合约小幅反弹，收涨 1.32%，报 84220 元 / 吨，形成 “现货承压下行、期货资金小幅修复” 的走势。 当前锂盐产业链处于上游供应放量 ..."
+          },
+          {
+            "title": "碳酸锂短期偏弱震荡 减产落地决定镍价上方空间",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2fwww.sohu.com%2fa%2f1109212347_122014422&c=143383970231220805&mkt=en-us",
+            "published": "Wed, 02 Dec 2026 02:23:00 GMT",
+            "description": "昨日碳酸锂主力合约收盘84480元/吨，涨幅0.57%。 国内供应端，近期供应增长预期持续兑现，海外锂矿持续到港，国内锂矿港口库存高企，锂矿现货供应压力仍存;锂盐产量随着锂辉石到港以及江西锂矿复产而重回增长。随着年底临近，部分锂盐厂年底及明年初备货需求提升，逢低询盘对矿价形成一定支撑，但采购仍以刚需及分批补库为主，对高价货源接受度有限。 需求端，磷酸铁锂整体延续稳中有增态势，企业生产有增有减，动力 ..."
+          },
+          {
+            "title": "碳酸锂基本面矛盾并不突出 关注阶段性供需错配带来的结构性机会",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612103951645585.html&c=9647068627404761291&mkt=en-us",
+            "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+            "description": "2026年，碳酸锂期货价格出现典型的“倒V”走势。年初碳酸锂主力合约价格约125000元／吨，最高触及209880元／吨，最低下探至80580元／吨。上半年盘面交易逻辑为矿端扰动带来的供给收缩预期，价格持续冲高。三季度之后，随着全球锂盐产能的稳步释放，终端需求季节性转弱，市场交易主线转向供应宽松，价格持续回落。年末盘面价格围绕成本线震荡，多空博弈加剧。 从供给端来看，年末国内碳酸锂行业开工率维持高 ..."
+          },
+          {
+            "title": "雅保卖矿，澳矿停产，赣锋、宁王逆势加码，2024年碳酸锂价格将走向 ...",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2fwww.36kr.com%2fp%2f2616664064139401&c=8737760938187403349&mkt=en-us",
+            "published": "Mon, 22 Jan 2024 15:59:00 GMT",
+            "description": "作为全球最大的锂电池生产商，近年来，宁德时代不断加大对上游锂矿的布局，矿山遍布全球。如今，即便在碳酸锂价格下行的情况下，依然逆势扩充产能。 除了在玻利维亚的项目，不久前，瑞士银行曾表示，受宁德时代在江西省一个大型项目的推动，未来两年（2024—2025年）中国的产量将增长40%。"
+          },
+          {
+            "title": "锂矿供给放量，锂价还能撑住吗？2027年碳酸锂价格展望",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611263940623854.html&c=16636359495831146429&mkt=en-us",
+            "published": "Thu, 26 Nov 2026 08:19:00 GMT",
+            "description": "2026年5月中旬， 电池 级碳酸 锂 现货价格一度突破20万元/吨。此后，随着国内 锂 矿复产预期升温、海外矿石进口增加，以及市场对2027年供给放量的担忧加剧， 锂 价持续回落。截至11月24日，Mysteel 电池 级碳酸锂现货均价已降至约9.05万元/吨。"
+          },
+          {
+            "title": "“双锂”反弹行情为何戛然而止",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-07%2fdoc-inkchcyy6774396.shtml&c=17189531434699864624&mkt=en-us",
+            "published": "Sun, 06 Dec 2026 16:00:00 GMT",
+            "description": "锂盐价格反弹行情戛然而止。12月4日，锂盐板块同步走弱。其中，氢氧化锂期货主力合约LI2706下跌5.55%，报收74140元／吨；碳酸锂期货主力合约LC2701下跌3.98%，报收85340元／吨。业内人士认为，此前“双锂”期价上行属于修复性反弹，缺乏坚实的基本面支撑，此次冲高回落再次表明，锂盐供需格局尚未出现根本性转向。 “前期反弹核心驱动在于宏观情绪修复与空头回补，并非供需基本面出现实质性改 ..."
+          },
+          {
+            "title": "碳酸锂8.7万元横盘 澳洲停矿与12月排产下滑谁先松动",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2fnews.10jqka.com.cn%2f20261209%2fc682711430.shtml&c=17030730130708448396&mkt=en-us",
+            "published": "Tue, 08 Dec 2026 18:12:00 GMT",
+            "description": "12月8日电池级碳酸锂周走高至8.7万元/吨，同一天研报却写着12月锂电排产环比下滑、正极与电芯企业延续去库。价格在涨，排产在降。更刺眼的是资金：碳酸锂期货持仓一周减3.9万手，成交减14.9万手。价格往上，仓位往下。图1：价格上、排产下、 ..."
+          },
+          {
+            "title": "锂业分会：8月国内碳酸锂价格小幅上涨 下游电池排产超出预期",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260921A04OVY00&c=17940665277057575747&mkt=en-us",
+            "published": "Mon, 21 Sep 2026 04:21:00 GMT",
+            "description": "智通财经APP获悉，9月21日，锂业分会发布2026年8月锂行业运行情况。2026年8月，碳酸锂价格小幅上涨，津巴布韦锂矿到港不及预期，部分企业停产检修，市场预期短期供应收紧。同时，下游电池排产超出预期，储能与动力电池同步拉动需求上涨。 2026年8月，国内 ..."
+          },
+          {
+            "title": "Mysteel解读：去库为何未能托住锂价，碳酸锂后续如何转势",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f2299163722%2f890a744a00102iq8q&c=14222383507171247570&mkt=en-us",
+            "published": "Tue, 01 Dec 2026 01:33:00 GMT",
+            "description": "引言：进入今年下半年以来，碳酸锂市场进入了基本面强但预期弱，产业链持续去库，但价格连续下跌的尴尬场景。截止11月底，碳酸锂总库存从6月份的18.7万吨持续下降至当下的9.6万吨，但碳酸锂价格持续下跌。截至11月30日， Mysteel 电池级碳酸锂晚盘均价为90454元/吨。"
+          },
+          {
+            "title": "碳酸锂期货跌破12万，单月跌21.81%，旺季为何不旺？",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa07c9d54226a21c646b956a1dbd&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260930A03PK100&c=15344031834614605528&mkt=en-us",
+            "published": "Wed, 30 Sep 2026 23:15:00 GMT",
+            "description": "会怎样影响电池成本和新能源车价格呢？旺季到来，为什么碳酸锂还处在下跌的路上呢？碳酸锂期货又跌了这么多。 9月28日 ..."
+          }
+        ],
+        "warning": "RSS搜索结果只能作为线索，不能直接作为真实开工率。",
+        "fallback_items": [
+          {
+            "title": "电池厂提前减产，氢氧化锂下一批货卖给谁？ - Sohu",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVZTZHJtMXdrdWh5YjFhSEVPQ3QxUlJHMFhvOE52QndyMEVQaVV5UkFyb0JJSnpFY1B2dmJweEx0X3ZxN1dZSGFGU0N1NmdxQmdoRUpJMWF0dVBjV0dIZXlYeVlNVmVnWmNoVHQzaC1MOE5YZmlaNUJ1bnd2QjBKR2JSNWVGLU9k?oc=5",
+            "published": "Fri, 04 Dec 2026 04:51:59 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVZTZHJtMXdrdWh5YjFhSEVPQ3QxUlJHMFhvOE52QndyMEVQaVV5UkFyb0JJSnpFY1B2dmJweEx0X3ZxN1dZSGFGU0N1NmdxQmdoRUpJMWF0dVBjV0dIZXlYeVlNVmVnWmNoVHQzaC1MOE5YZmlaNUJ1bnd2QjBKR2JSNWVGLU9k?oc=5\" target=\"_blank\">电池厂提前减产，氢氧化锂下一批货卖给谁？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>"
+          },
+          {
+            "title": "检修减产 VS 产能释放！碳酸锂反弹，拐点来了吗？ - 电子工程专辑EE Times China",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUWd3eV96bVVzS1JOYmdneHNZMkdWWnBnRll1aDZMVVZxYWhmVm0yNDBzYk9kS2x1dUNraGZwWHVuWGxDUDY0VEo4RTBNZ2oySjJB?oc=5",
+            "published": "Sun, 16 Aug 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MUWd3eV96bVVzS1JOYmdneHNZMkdWWnBnRll1aDZMVVZxYWhmVm0yNDBzYk9kS2x1dUNraGZwWHVuWGxDUDY0VEo4RTBNZ2oySjJB?oc=5\" target=\"_blank\">检修减产 VS 产能释放！碳酸锂反弹，拐点来了吗？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">电子工程专辑EE Times China</font>"
+          },
+          {
+            "title": "津巴布韦暂停锂矿出口，影响有多大？ - 华尔街见闻",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaW82RGgybUJleGxCa0w3dVplVU02YXpMclhjTURZTThmYklFZncxTzl4V25mWTVid283NDBCb3J5dm5lSmFKSHRHUkRfd2hVTl9R?oc=5",
+            "published": "Thu, 26 Feb 2026 08:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaW82RGgybUJleGxCa0w3dVplVU02YXpMclhjTURZTThmYklFZncxTzl4V25mWTVid283NDBCb3J5dm5lSmFKSHRHUkRfd2hVTl9R?oc=5\" target=\"_blank\">津巴布韦暂停锂矿出口，影响有多大？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华尔街见闻</font>"
+          },
+          {
+            "title": "澳洲“柴油荒”碳酸锂面临减产 国内锂矿供应预期紧缩 - ChemNet News",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pOVN2b1RDeXdGLW5tbVFyenZXUzBxZFJTVm1VTUlPanFRUEdoYnlyMFFmZ050ZkhMTnhYdHNZcWdEOG1XT0k0QWx0dEdycUZtZzZpek5vQklmRmMtSGlv?oc=5",
+            "published": "Mon, 30 Mar 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pOVN2b1RDeXdGLW5tbVFyenZXUzBxZFJTVm1VTUlPanFRUEdoYnlyMFFmZ050ZkhMTnhYdHNZcWdEOG1XT0k0QWx0dEdycUZtZzZpek5vQklmRmMtSGlv?oc=5\" target=\"_blank\">澳洲“柴油荒”碳酸锂面临减产 国内锂矿供应预期紧缩</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ChemNet News</font>"
+          },
+          {
+            "title": "锂价持续下探，行业谋求破局 - 人民日报",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnp1OFZteFJGVlpYanJpY2NfTnhKSEZNR2RKODl0aG5TLTAya0NTb0M3WmJaWEQ0dUtxejl0S1JhSU1xbjh3bDEwYnVLY2R0SWhuRDhTSUV0cXJTR0VPOGNFX2I1YTA5OTBjZXp0dUZoMkJOS3BDeU1OczhBc0hGWDlB?oc=5",
+            "published": "Mon, 09 Jun 2025 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnp1OFZteFJGVlpYanJpY2NfTnhKSEZNR2RKODl0aG5TLTAya0NTb0M3WmJaWEQ0dUtxejl0S1JhSU1xbjh3bDEwYnVLY2R0SWhuRDhTSUV0cXJTR0VPOGNFX2I1YTA5OTBjZXp0dUZoMkJOS3BDeU1OczhBc0hGWDlB?oc=5\" target=\"_blank\">锂价持续下探，行业谋求破局</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民日报</font>"
+          }
+        ]
+      },
+      "lithium_price": {
+        "status": "discovery_only",
+        "source": "Bing News",
+        "source_url": "https://www.bing.com/news/search?q=%E7%A2%B3%E9%85%B8%E9%94%82%20%E4%BB%B7%E6%A0%BC%20%E6%9C%9F%E8%B4%A7%20%E7%8E%B0%E8%B4%A7&format=rss&setlang=zh-hans",
+        "retrieved_at": "2026-12-10T01:02:00.061125+00:00",
+        "items": [
+          {
+            "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元关口",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611103927489876.html&c=1003170827980472878&mkt=en-us",
+            "published": "Tue, 10 Nov 2026 10:47:00 GMT",
+            "description": "11月10日，国内 期货 市场碳酸 锂 主力合约价格收于87100元/吨，单日跌幅近3%。此前在11月4日，该主力合约价格一度触及86360元/吨的年内低点，较今年5月中旬209840元/吨的高点已跌去近六成。"
+          },
+          {
+            "title": "持仓资金较峰值回落331亿元，碳酸锂期货、现货再创年内新低",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2fwww.sohu.com%2fa%2f1106818616_409908&c=3910222952321897557&mkt=en-us",
+            "published": "Thu, 26 Nov 2026 11:02:00 GMT",
+            "description": "锂盐产品价格续创年内新低。 11月26日，碳酸锂期货主力2701合约再次下跌3.16%，最新价降至8.16万元/吨，同日国内电池级碳酸锂现货平均价降至8.5万元/吨。 “下游12月排产环比预期下滑，随着旺季结束，需求淡季将主导年前的需求端。”信达期货当天分析指出，市场对于环比降幅还存在一定的预期差，即12月可能存在下滑幅度更加显著的情况。 除了行业供需关系的变化因素外，资金的持续撤离一定程度上也放 ..."
+          },
+          {
+            "title": "12月9日碳酸锂价格维稳，主力合约收盘8.58万元/吨！",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-12-09%2fdoc-inkcptsk5513219.shtml&c=15067854684661149062&mkt=en-us",
+            "published": "Wed, 09 Dec 2026 01:31:00 GMT",
+            "description": "电池工业网讯  12月9日，碳酸锂期货主力合约lc2701收盘价8.58万元/吨，较昨日微涨0.68%；现货价格同步维稳，电碳报价8.7万元/吨，与昨日持平。受此影响，碳酸锂上游锂矿、下游相关材料价格整体变化不大。12月9日主要电池材料价格详情如下表： ..."
+          },
+          {
+            "title": "碳酸锂期货2701合约价格较5月份高点跌超50% 市场继续“看空”情绪浓厚",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-10-12%2fdoc-iniuypex5300182.shtml&c=7978884430622889490&mkt=en-us",
+            "published": "Mon, 12 Oct 2026 12:41:00 GMT",
+            "description": "近期，碳酸锂期货价格持续大幅下跌，引发市场关注。截至10月12日收盘，碳酸锂期货2701合约跌11.79%，报收104740元/吨，跌破11 ..."
+          },
+          {
+            "title": "下游传统消费旺季临近 碳酸锂期货和现货价格同步反弹",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202608153842139993.html&c=12849357486840361165&mkt=en-us",
+            "published": "Fri, 14 Aug 2026 17:00:00 GMT",
+            "description": "近期，碳酸锂期货、现货价格同步反弹。8月14日，碳酸锂主力合约2609开盘报149700元/吨，收盘报153940元/吨，当日收盘价较上日 ..."
+          },
+          {
+            "title": "需求旺季不涨反跌，碳酸锂价格失守11万元关口",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261012A0AH9K00%3fadChannelId%3dfinance&c=13907896012921042406&mkt=en-us",
+            "published": "Mon, 12 Oct 2026 12:43:00 GMT",
+            "description": "今日碳酸锂期货出现持仓增加但价格下跌的情形。 据Wind数据，截至10月12日收盘，碳酸锂期货主力合约持仓约42.9万手，较上一交易日增加约7401手，日增仓1.76%。 “9月碳酸锂先跌后涨再跌，价格重心整体下移，行情更多由资金抱团交易驱动。"
+          },
+          {
+            "title": "碳酸锂期货和现货价格同步反弹",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260815A0553Q00&c=403485527563172073&mkt=en-us",
+            "published": "Sat, 15 Aug 2026 03:23:00 GMT",
+            "description": "近期，碳酸锂期货、现货价格同步反弹。8月14日，碳酸锂主力合约2609开盘报149700元/吨，收盘报153940元/吨，当日收盘价较上日 ..."
+          },
+          {
+            "title": "热点 | 金属期货大面积飘绿 碳酸锂主力合约重挫逼近83000关口",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611253939376059.html&c=14085876686422561163&mkt=en-us",
+            "published": "Wed, 25 Nov 2026 02:31:00 GMT",
+            "description": "五矿期货指出，碳酸锂期现价格继续回落，期货跌幅明显大于现货，MMLC现货指数较主力合约升水扩大至1280元/吨。盘面下跌同时持仓量小幅增加，显示空头资金继续介入。基本面来看，供给端产能逐步复产，供应回升压力增加；需求端正极材料排产环比下降，下游采购以刚需为主；库存仍在去化，但去库幅度明显收窄。贸易市场升水下降，反映现货采购积极性仍然有限。预计碳酸锂延续震荡偏弱，主力合约参考运行区间85000—92 ..."
+          },
+          {
+            "title": "碳酸锂下探9万关口！现货补跌，股期双杀，宽幅寻底“底”在哪里？",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2fnews.bjx.com.cn%2fhtml%2f20261026%2f1517635.shtml&c=13094983771019087044&mkt=en-us",
+            "published": "Mon, 26 Oct 2026 04:33:00 GMT",
+            "description": "近期碳酸锂期货市场波动骤然放大，价格接连下探，一度逼近9万元/吨整数关口，10月23日碳酸锂期货主链盘面最低触及90880元 ..."
+          },
+          {
+            "title": "锂矿供给放量，锂价还能撑住吗？2027年碳酸锂价格展望",
+            "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19fa0750764434821d38a61dce6d35&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611263940623854.html&c=6027390536055563337&mkt=en-us",
+            "published": "Thu, 26 Nov 2026 08:19:00 GMT",
+            "description": "2026年5月中旬，电池级碳酸锂现货价格一度突破20万元/吨。此后，随着国内锂矿复产预期升温、海外矿石进口增加，以及市场对2027年供给放量的担忧加剧，锂价持续回落。截至11月24日，Mysteel电池级碳酸锂现货均价已降至约9.05万元/吨。 展望2027年，锂市场将进入一个新的供需博弈阶段。 供给端，澳大利亚矿山扩产复产、非洲锂资源开发以及国内江西锂云母矿山复产，将共同推动全球锂资源供应增长。"
+          }
+        ],
+        "warning": "RSS搜索结果只能作为线索，不能直接作为真实开工率。",
+        "fallback_items": [
+          {
+            "title": "碳酸锂期货承压 车价会跟着降吗？ - 东方财富",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vSXVSNXBPRHJjWm9ZN3hNVk45dWh1WW9nVWJBWEtHUDExLVBZX0RsQU8wNW1YaFJOd3hsMU9ENGUyaXg0RmR0bnVwaTRza1ZoQk9vRDNvdDFabTZ1S0dpNA?oc=5",
+            "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vSXVSNXBPRHJjWm9ZN3hNVk45dWh1WW9nVWJBWEtHUDExLVBZX0RsQU8wNW1YaFJOd3hsMU9ENGUyaXg0RmR0bnVwaTRza1ZoQk9vRDNvdDFabTZ1S0dpNA?oc=5\" target=\"_blank\">碳酸锂期货承压 车价会跟着降吗？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>"
+          },
+          {
+            "title": "大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩预期 - 21财经",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHhQdmdycHRiNHpxSURkMTNqdS1YcGs4TmZSNWtkSkNqN3B4eng1THBsd2ZuOVJfa3Q5Z2VTVWhFd1VsMGVSQmJVWndHNHJyOXVwWW9zOTVSLVM2MzhOLXdHOHpFNG85MWVMTXgwRzRGODNHaXVSdHRfdzlCcnNiOUxseWZJdFZscFVXLWloMA?oc=5",
+            "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHhQdmdycHRiNHpxSURkMTNqdS1YcGs4TmZSNWtkSkNqN3B4eng1THBsd2ZuOVJfa3Q5Z2VTVWhFd1VsMGVSQmJVWndHNHJyOXVwWW9zOTVSLVM2MzhOLXdHOHpFNG85MWVMTXgwRzRGODNHaXVSdHRfdzlCcnNiOUxseWZJdFZscFVXLWloMA?oc=5\" target=\"_blank\">大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩预期</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>"
+          },
+          {
+            "title": "碳酸锂期货价格高位跳水失守19万关口，需求端势头强劲，后续或仍有支撑 - 财联社",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9seFNqUnVKc3N2RWNwbFkzYmVfSjF4WVhaSW42eGRSRTlGSEdCcnlnbTgtR1h6eDc3MXFYUXRwNmNJbG5kSm5KRQ?oc=5",
+            "published": "Tue, 19 May 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9seFNqUnVKc3N2RWNwbFkzYmVfSjF4WVhaSW42eGRSRTlGSEdCcnlnbTgtR1h6eDc3MXFYUXRwNmNJbG5kSm5KRQ?oc=5\" target=\"_blank\">碳酸锂期货价格高位跳水失守19万关口，需求端势头强劲，后续或仍有支撑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>"
+          },
+          {
+            "title": "碳酸锂期货价格猛涨：一场偏离实体需求的危险游戏？ - 人民日报",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNWltaEdNTE5kLXU4SEFnX3VyQVNIM18zTC11Q3VONmhwTko0WTF6VHRyZTVNRmFGOGowZmpSUDJMWmduRFVmOURGYURHOHYtQnBXNnZWTHBGWVJiUHU3VDlIRk5OWVU3M3VjT2g1SGI4dDYzVV9UT1VDcHN3S0x3VlV3?oc=5",
+            "published": "Mon, 12 Jan 2026 08:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPNWltaEdNTE5kLXU4SEFnX3VyQVNIM18zTC11Q3VONmhwTko0WTF6VHRyZTVNRmFGOGowZmpSUDJMWmduRFVmOURGYURHOHYtQnBXNnZWTHBGWVJiUHU3VDlIRk5OWVU3M3VjT2g1SGI4dDYzVV9UT1VDcHN3S0x3VlV3?oc=5\" target=\"_blank\">碳酸锂期货价格猛涨：一场偏离实体需求的危险游戏？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民日报</font>"
+          },
+          {
+            "title": "碳酸锂日报：碳酸锂价格震荡走弱 下游成交量环比提升 - 新浪财经_金融信息服务商",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdURneGdLdlRCYjhJNDBBV3pvV1lZNHZTeGxlLVVmd3BqejdKS0x4WU9aV0xtZHZUWnBqQUVsVGtXQ1ZRUjRGWk1zOWYwY3BEdEZCWkpOcXV1V05pLVJDaWlZZzAtandXZFZFLThtYkhnRExzX3ZZTUJlcWYyX2dWbGdwRlBoYjlSZWF4WWRlUXhCdnRXeGdoNHBWWnJpcTJmdUxnbUQ3ZkIxQ2pVejVyZGY2WEJoaDFhUzFDSklYS1ZhMy1DSEFhWUtFajR2aHJvU054b25OT0dDanFsWnFBMlZlQ2kycVU3U2J0S1hPUVpxdklMYWc?oc=5",
+            "published": "Wed, 17 Jun 2026 07:00:00 GMT",
+            "description": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdURneGdLdlRCYjhJNDBBV3pvV1lZNHZTeGxlLVVmd3BqejdKS0x4WU9aV0xtZHZUWnBqQUVsVGtXQ1ZRUjRGWk1zOWYwY3BEdEZCWkpOcXV1V05pLVJDaWlZZzAtandXZFZFLThtYkhnRExzX3ZZTUJlcWYyX2dWbGdwRlBoYjlSZWF4WWRlUXhCdnRXeGdoNHBWWnJpcTJmdUxnbUQ3ZkIxQ2pVejVyZGY2WEJoaDFhUzFDSklYS1ZhMy1DSEFhWUtFajR2aHJvU054b25OT0dDanFsWnFBMlZlQ2kycVU3U2J0S1hPUVpxdklMYWc?oc=5\" target=\"_blank\">碳酸锂日报：碳酸锂价格震荡走弱 下游成交量环比提升</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经_金融信息服务商</font>"
+          }
+        ]
+      }
+    },
+    "signals": {
+      "lithium_price": {
+        "main_last": 83980.0,
+        "main_change_pct": 0.35850860420650094,
+        "main_volume": 292023.0,
+        "main_open_interest": 6038.0,
+        "top_contracts": [
+          {
+            "contract": "碳酸锂2701",
+            "last": 85940.0,
+            "change_pct": 0.65589130944015,
+            "open_interest": 5560.0
+          },
+          {
+            "contract": "碳酸锂2709",
+            "last": 84520.0,
+            "change_pct": 0.9555661729574774,
+            "open_interest": 1213.0
+          },
+          {
+            "contract": "碳酸锂2612",
+            "last": 85700.0,
+            "change_pct": -0.09326183259501049,
+            "open_interest": 665.0
+          },
+          {
+            "contract": "碳酸锂2703",
+            "last": 83700.0,
+            "change_pct": 0.5526189332051898,
+            "open_interest": 242.0
+          },
+          {
+            "contract": "碳酸锂2706",
+            "last": 83900.0,
+            "change_pct": 0.382866714525006,
+            "open_interest": 128.0
+          }
+        ],
+        "signal": "neutral",
+        "note": "碳酸锂期货主力变动 +0.36%，价格区间震荡。",
+        "status": "confirmed"
+      },
+      "sector": {
+        "count": 0,
+        "up_count": 0,
+        "down_count": 0,
+        "avg_change_pct": null,
+        "signal": "neutral",
+        "status": "missing"
+      },
+      "macro_watch": {
+        "cnh": "normal",
+        "fomc": "monitor"
+      },
+      "action": "🟡 观望：暂无明显单边信号。",
+      "data_health": {
+        "lithium_price": "confirmed",
+        "a_shares": "missing",
+        "asx_announcements": 5,
+        "ir_pages": 1,
+        "usd_cnh": "confirmed",
+        "summary": "锂价:OK | A股:missing | ASX公告:5/5 IR:1/2 | 汇率:OK",
+        "overall": "PARTIAL"
+      },
+      "industry_confirmed": false,
+      "rules": [
+        "预测排产不能等同实际开工率",
+        "搜索新闻不能等同官方减产公告",
+        "缺失数据不能让AI自行补全",
+        "宏观指标只能用于风险过滤",
+        "期货价格仅代表盘面预期，不等同于现货成交价"
+      ]
+    }
+  }
+}
